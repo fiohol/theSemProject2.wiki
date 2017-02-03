@@ -1,0 +1,1 @@
+Benvenuti nel wiki di The Sem Project 2, un progetto completamente open source creato con lo scopo di mettere a disposizione un sistema per la classificazione automatica, basata su algoritmi statisti bayesiani di testi e per l'estrazione di informazioni attraverso espressioni regolari e pattern matching.

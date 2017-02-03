@@ -1,7 +1,7 @@
 Benvenuti nel wiki di The Sem Project 2, un progetto completamente open source creato con lo scopo di mettere a disposizione un classificatore bayesiano per la classificazione di testi e un sistema di pattern matching per l'estrazione di informazioni strutturate.
 
 Il progetto è composto da cinque distinti elementi:
-- **commons**: oggetti di base ed utilities
+- **[commons](https://github.com/fiohol/theSemProject2/wiki/Commons)**: oggetti di base ed utilities
 - **engine**: classificatore bayesiano, sistema di sentence boundary detection e pattern matching
 - **configurator**: gui per istruire il classificatore bayesiano e definire le regole di segmentazione e pattern matching
 - **server**: sistema per esporre i metodi dell'engine come webservices. Permette la delocalizzazione del motore e il suo utilizzo in cloud

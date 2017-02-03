@@ -1,1 +1,1 @@
-Benvenuti nel wiki di The Sem Project 2, un progetto completamente open source creato con lo scopo di mettere a disposizione un classificatore bayesiano per la classificazione di testi e un sistema di pattern matching attraverso espressioni regolari per l'estrazione di informazioni strutturate.
+Benvenuti nel wiki di The Sem Project 2, un progetto completamente open source creato con lo scopo di mettere a disposizione un classificatore bayesiano per la classificazione di testi e un sistema di pattern matching per l'estrazione di informazioni strutturate.

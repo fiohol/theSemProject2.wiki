@@ -1,0 +1,1 @@
+Il progetto commons mette a disposizione gli oggetti base usati in tutte le altre librerie

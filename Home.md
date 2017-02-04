@@ -2,7 +2,7 @@ Benvenuti nel wiki di The Sem Project 2, un progetto completamente open source c
 
 Il progetto è composto da cinque distinti elementi:
 - **[commons](https://github.com/fiohol/theSemProject2/wiki/Commons)**: oggetti di base ed utilities
-- **engine**: classificatore bayesiano, sistema di sentence boundary detection e pattern matching
-- **configurator**: gui per istruire il classificatore bayesiano e definire le regole di segmentazione e pattern matching
-- **server**: sistema per esporre i metodi dell'engine come webservices. Permette la delocalizzazione del motore e il suo utilizzo in cloud
-- **client**: driver per accedere al server in modo trasparente all'utente, con un uso minimale di librerie in modo da essere integrato in tutti i progetti
+- **[engine](https://github.com/fiohol/theSemProject2/wiki/Engine)**: classificatore bayesiano, sistema di sentence boundary detection e pattern matching
+- **[configurator] (https://github.com/fiohol/theSemProject2/wiki/Configurator)**: gui per istruire il classificatore bayesiano e definire le regole di segmentazione e pattern matching
+- **[server](https://github.com/fiohol/theSemProject2/wiki/Server)**: sistema per esporre i metodi dell'engine come webservices. Permette la delocalizzazione del motore e il suo utilizzo in cloud
+- **[client](https://github.com/fiohol/theSemProject2/wiki/Client)**: driver per accedere al server in modo trasparente all'utente, con un uso minimale di librerie in modo da essere integrato in tutti i progetti

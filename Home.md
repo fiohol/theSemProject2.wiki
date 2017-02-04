@@ -19,6 +19,8 @@ Quindi compilate **Engine**. A questo punto avete a disposizione un sistema di c
 Perché l'**Engine** possa funzionare correttamente è necessario configurare il sistema. 
 La consolle di configurazione è realizzata attraverso il progetto **Configurator**
 Attraverso il **Configurator** è possibile generare e manutenere l'**Indice**.
+Quando compilate, il progetto genera nella cartella target il jar di progetto e tutte le librerie necessarie nella sottocartella \lib. Il jar è già configurato per far partire il configuratore.
+E' tuttavia consigliabile generare uno script di startup per assegnare al sistema una memoria minima di 3GB.
 #### Indice
 L'indice è una cartella di filesystem dove vengono memorizzate tutte le configurazioni per far funzionare il sistema.
 Nella cartelle di indice vengono memorizzati:
@@ -28,7 +30,11 @@ Nella cartelle di indice vengono memorizzati:
 - Il file di configurazione delle regole di segmentazione
 - La cartella dei datasources per l'arricchimento
 - La cartella dei backup
-
+### Server
+Il server fa per voi se integrare l'**Engine** nella vostra applicazione diventa impossibile a causa di una compatibilità di librerie o, meglio, se volete avere un'architettura applicativa basata su servizi.
+Compilatelo, si genererà automaticamente il .war che potete pubblicare su un semplice Tomcat 
+### Client
+Il client è una libreria minimale che potete integrare nella vostra applicazione per accedere al server in modo del tutto trasparente. Compilatelo e poi integratelo nella vostra applicazione.
 
 
 

@@ -9,3 +9,12 @@ Il progetto è composto da cinque distinti elementi:
 
 Tutte le classi sviluppate nel progetto sono documentate e ampiamente commentate.
 Nella cartella target di ogni sottoprogetto si trova la cartella apidocs con il javadoc generato.
+
+## Per partire
+Come prima cosa scaricate l'intero progetto.
+Se utilizzate Netbeans il progetto è già configurato come 5 progetti indipendenti.
+
+Come prima cosa compilate il progetto **Commons**. Nessun altro progetto progetto può essere compilato senza Comomns.
+
+
+ 

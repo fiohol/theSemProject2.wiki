@@ -9,15 +9,12 @@ Il progetto è composto da cinque distinti elementi:
 
 Tutte le classi sviluppate nel progetto sono documentate e ampiamente commentate.
 Nella cartella target di ogni sottoprogetto si trova la cartella apidocs con il javadoc generato.
-
 ## Per partire
 Come prima cosa scaricate l'intero progetto.
 Se utilizzate Netbeans il progetto è già configurato come 5 progetti indipendenti.
-
 ### Commons ed Engine
 Come prima cosa compilate il progetto **Commons**. Nessun altro progetto progetto può essere compilato senza Commons.
 Quindi compilate **Engine**. A questo punto avete a disposizione un sistema di classificazione e segmentazione di testi.
-
 ### Configurator
 Perché l'**Engine** possa funzionare correttamente è necessario configurare il sistema. 
 La consolle di configurazione è realizzata attraverso il progetto **Configurator**

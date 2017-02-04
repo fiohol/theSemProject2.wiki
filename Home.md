@@ -6,3 +6,6 @@ Il progetto è composto da cinque distinti elementi:
 - **[configurator] (https://github.com/fiohol/theSemProject2/wiki/Configurator)**: gui per istruire il classificatore bayesiano e definire le regole di segmentazione e pattern matching
 - **[server](https://github.com/fiohol/theSemProject2/wiki/Server)**: sistema per esporre i metodi dell'engine come webservices. Permette la delocalizzazione del motore e il suo utilizzo in cloud
 - **[client](https://github.com/fiohol/theSemProject2/wiki/Client)**: driver per accedere al server in modo trasparente all'utente, con un uso minimale di librerie in modo da essere integrato in tutti i progetti
+
+Tutte le classi sviluppate nel progetto sono documentate e ampiamente commentate.
+Nella cartella target di ogni sottoprogetto si trova la cartella apidocs con il javadoc generato.

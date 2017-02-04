@@ -19,6 +19,16 @@ Quindi compilate **Engine**. A questo punto avete a disposizione un sistema di c
 Perché l'**Engine** possa funzionare correttamente è necessario configurare il sistema. 
 La consolle di configurazione è realizzata attraverso il progetto **Configurator**
 Attraverso il **Configurator** è possibile generare e manutenere l'**Indice**.
+#### Indice
+L'indice è una cartella di filesystem dove vengono memorizzate tutte le configurazioni per far funzionare il sistema.
+Nella cartelle di indice vengono memorizzati:
+- Un indice di lucene per ogni lingua (una cartella per ogni lingua)
+- I file dei vocabolari delle stopword
+- Il file di configurazione della struttura di classificazione
+- Il file di configurazione delle regole di segmentazione
+- La cartella dei datasources per l'arricchimento
+- La cartella dei backup
+
 
 
 

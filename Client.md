@@ -5,4 +5,4 @@ Questa libreria è stata concepita per poter lavorare con il minimo numero di li
 Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 - Importare [engine](https://github.com/fiohol/theSemProject2/wiki/Engine) (e tutte le sue librerie) nel suo progetto. Le chiamate sono attraverso API e il tutto può girare nella stessa VM
 - Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) e comunicare direttamente con il server
-- Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) ed integrare nella propria applicazione il (Client)(https://github.com/fiohol/theSemProject2/wiki/Client) (e i (commons)(https://github.com/fiohol/theSemProject2/wiki/Commons)) in modo da non dover gestire direttamente la comunicazione
+- Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) ed integrare nella propria applicazione il [Client](https://github.com/fiohol/theSemProject2/wiki/Client) (e i [commons](https://github.com/fiohol/theSemProject2/wiki/Commons)) in modo da non dover gestire direttamente la comunicazione

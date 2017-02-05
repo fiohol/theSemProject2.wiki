@@ -6,4 +6,4 @@ La libreria è divisa in quattro package:
 - tagcloud che contiene gli elementi per gestire il tagclouding
 - utils che contiene elementi di utilità per tutti gli altri progetti
 
-
+Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/commons/)

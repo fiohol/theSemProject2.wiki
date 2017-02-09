@@ -10,20 +10,18 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 ## Esempio di utilizzo
 
 `
-
 SemClientService scs = new SemClientService("localhost:8084");
 String[] servers = scs.getServers();
-
 for (int i = 0; i < servers.length; i++) {
     File file = new File("C:\\temp\\test.pdf");
     System.out.println("Test server: " + servers[i]);
     System.out.println("Details: " + scs.getServerDetails(servers[i]));
-    System.out.println("Lingua(it): " + scs.getLanguage(servers[i], "Uno due tre la peppina fa il caffé"));
-    System.out.println("Lingua(en): " + scs.getLanguage(servers[i], "Not sure which exam to take? Try our online test to find out which Cambridge English exam is right for you. It's quick, free and gives an instant score."));
+    System.out.println("Lingua(it): " + scs.getLanguage(servers[i], "Testo in italiano"));
+    System.out.println("Lingua(en): " + scs.getLanguage(servers[i], "Not sure which exam to take"));
     NodeData root = scs.getClassificationTree(servers[i]);
-    System.out.println("Albero:\n" + NodeData.getCSVDocument(root));
+    System.out.println("Albero:");
+    System.out.println(NodeData.getCSVDocument(root));
     System.out.println("Test con file condiviso...");
-
     String text = scs.getText(servers[i], file);
     System.out.println("Testo: " + text);
     System.out.println(scs.getFormattedHtml(servers[i], file));
@@ -36,7 +34,6 @@ for (int i = 0; i < servers.length; i++) {
         outputfile = new File("C:\\temp\\" + name + "-temp-file-image.jpg");
         ImageIO.write(images.get(name), "jpg", outputfile);
     }
-
     System.out.println("------------------------------------------------------------------------");
     System.out.println("Test con byte[]...");
     RandomAccessFile raf = new RandomAccessFile(file, "r");
@@ -50,7 +47,6 @@ for (int i = 0; i < servers.length; i++) {
     bufferedImage = scs.getPicture(servers[i], content);
     outputfile = new File("C:\\temp\\temp-bytes-image.jpg");
     ImageIO.write(bufferedImage, "jpg", outputfile);
-
     images = scs.getImages(servers[i], content);
     for (String name : images.keySet()) {
         outputfile = new File("C:\\temp\\" + name + "-temp-bytes-image.jpg");
@@ -60,7 +56,7 @@ for (int i = 0; i < servers.length; i++) {
     System.out.println("Test con testo...");
     System.out.println(scs.getFormattedHtml(servers[i], text));
     System.out.println(scs.getSegmentation(servers[i], text).toString(4));
-    List<ClassificationPath> cpl = scs.getClassifications(servers[i], "segretaria di direzione, impegata contabile, addetta al centralino");
+    List<ClassificationPath> cpl = scs.getClassifications(servers[i], "pippo pluto paperino");
     for (int j = 0; j < cpl.size(); j++) {
         System.out.println("\t" + cpl.get(j).toString());
     }

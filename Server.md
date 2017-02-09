@@ -24,10 +24,7 @@ Una volta attivo il server sarà raggiungibile in due modi:
 * SemServerLog: Gestione del log del server, con log diretto sul Log commons e sul log del contesto servlet
 * SemServerLoginBean: Elemento di login a sistema
 * SemServerPwdBean: Bean per la gestione del cambio password
-* SemService: Interfaccia Webservice di openSemServer, interfaccia SemServer e ne espone i metodi come WebServices. Tutti i metodi di processing sono stati pensati per lavorare su 
-* * Testo piano
-* * Stream binario
-* * File condiviso. In questo caso client e server devono essere sullo stesso server o devono condividere con lo stesso nome il percorso per arrivare al file.
+* SemService: Interfaccia Webservice di openSemServer, interfaccia SemServer e ne espone i metodi come WebServices. Tutti i metodi di processing sono stati pensati per lavorare su Testo piano, Stream binario, File condiviso. In questo caso client e server devono essere sullo stesso server o devono condividere con lo stesso nome il percorso per arrivare al file.
 
 I metodi esposti via webservice sono descritti nel [javadoc](https://fiohol.github.io/theSemProject2-apidocs/server/org/thesemproject/server/SemService.html) della classe SemService 
 

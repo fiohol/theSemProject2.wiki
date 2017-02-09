@@ -13,6 +13,7 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 SemClientService scs = new SemClientService("localhost:8084");
 String[] servers = scs.getServers();
+
 for (int i = 0; i < servers.length; i++) {
     File file = new File("C:\\temp\\test.pdf");
     System.out.println("Test server: " + servers[i]);

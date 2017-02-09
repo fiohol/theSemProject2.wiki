@@ -41,6 +41,13 @@ Questi due KPI si sono resi necessari per gestire i casi in cui a fronte di un d
 
 Il sottopackage GUI contiene invece tutte le classi per rappresentare graficamente (nell'editor di Configurazione) gli elementi di configurazione del motore. Queste classi sono in questo progetto e non nel progetto di configurator perché per ottimizzare i tempi, al momento dell'inizializzazione del sistema o al momento della lettura della configurazione da file, gli oggetti grafici vengono inizializzati contestualmente agli oggetti veri e propri ottimizzando tempo e memoria. Una possibile evoluzione del sistema potrebbe essere quella di spostare questo package nel package del Configurator gestendo tutta la parte di inizializzazione.
 
+## Parser
+Il Parser è un package di interfacciamento verso il progetto Apache TIKA con il fine di mettere a disposizione API semplici per la conversione in testo di documenti complessi.
+* DocumentParser: Parser basato su TIKA per estrarre contenuto da documenti
+* SemEmbeddedDocumentsExtractor: Estrattore di contenuti binari da un documento (immagini, OLE embedded)
+* TesseractOCRConfig: Configurazione per accedere al Tesseact-OCR
+* TesseractOCRParser: TesseractOCRParser powered by tesseract-ocr engine (con qualche personalizzazione e bypass)
+
 
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/engine/)

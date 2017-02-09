@@ -9,10 +9,8 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 ## Esempio di utilizzo
 
-`
- try {
-            
-SemClientService scs = new SemClientService("localhost:8084");
+>  try {
+            SemClientService scs = new SemClientService("localhost:8084");
             String[] servers = scs.getServers();
             ObjectMapper mapper = new ObjectMapper();
             for (int i = 0; i < servers.length; i++) {
@@ -91,9 +89,6 @@ SemClientService scs = new SemClientService("localhost:8084");
             e.printStackTrace();
         }
         System.exit(0);
-`
-
-
 
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/client/)

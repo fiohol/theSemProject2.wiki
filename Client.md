@@ -8,9 +8,10 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 * Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) ed integrare nella propria applicazione il [Client](https://github.com/fiohol/theSemProject2/wiki/Client) (e i [commons](https://github.com/fiohol/theSemProject2/wiki/Commons)) in modo da non dover gestire direttamente la comunicazione
 
 ## Esempio di utilizzo
-`SemClientService scs = new SemClientService("server:porta"); //Apre il canale con il server`
-
-`String[] servers = scs.getServers(); // Lista dei server`
+Apre il canale con il server
+`SemClientService scs = new SemClientService("server:porta"); `
+Lista dei server
+`String[] servers = scs.getServers(); `
 
 `for (int i = 0; i < servers.length; i++) { //Per ogni server testa tutti i metodi`
 

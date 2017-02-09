@@ -11,7 +11,8 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 `
  try {
-            SemClientService scs = new SemClientService("localhost:8084");
+            
+SemClientService scs = new SemClientService("localhost:8084");
             String[] servers = scs.getServers();
             ObjectMapper mapper = new ObjectMapper();
             for (int i = 0; i < servers.length; i++) {

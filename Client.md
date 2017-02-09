@@ -9,8 +9,9 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 ## Esempio di utilizzo
 
-`try {
+`
 
+try {
             SemClientService scs = new SemClientService("localhost:8084");
 
             String[] servers = scs.getServers();

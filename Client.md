@@ -33,7 +33,6 @@ Esempio
                     outputfile = new File("C:\\temp\\" + name + "-temp-file-image.jpg");
                     ImageIO.write(images.get(name), "jpg", outputfile);
                 }
-
                 System.out.println("------------------------------------------------------------------------");
                 System.out.println("Test con byte[]...");
                 RandomAccessFile raf = new RandomAccessFile(file, "r");
@@ -47,7 +46,6 @@ Esempio
                 bufferedImage = scs.getPicture(servers[i], content);
                 outputfile = new File("C:\\temp\\temp-bytes-image.jpg");
                 ImageIO.write(bufferedImage, "jpg", outputfile);
-
                 images = scs.getImages(servers[i], content);
                 for (String name : images.keySet()) {
                     outputfile = new File("C:\\temp\\" + name + "-temp-bytes-image.jpg");
@@ -87,5 +85,6 @@ Esempio
             e.printStackTrace();
         }
         System.exit(0);
+
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/client/)

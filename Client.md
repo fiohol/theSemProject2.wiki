@@ -8,13 +8,18 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 * Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) ed integrare nella propria applicazione il [Client](https://github.com/fiohol/theSemProject2/wiki/Client) (e i [commons](https://github.com/fiohol/theSemProject2/wiki/Commons)) in modo da non dover gestire direttamente la comunicazione
 
 ## Esempio di utilizzo
-`
-SemClientService scs = new SemClientService("server:porta"); //Apre il canale con il server
+`SemClientService scs = new SemClientService("server:porta"); //Apre il canale con il server
+
 String[] servers = scs.getServers(); // Lista dei server
+
 for (int i = 0; i < servers.length; i++) { //Per ogni server testa tutti i metodi
+
     File file = new File("C:\\temp\\test.pdf"); //File PDF su cui testare le cose
+
     System.out.println("Test server: " + servers[i]);
+
     System.out.println("Details: " + scs.getServerDetails(servers[i])); //Dettagli sullo stato del server
+
     System.out.println("Lingua(it): " + scs.getLanguage(servers[i], "Uno due tre la peppina fa il caffé")); //Test per verificare il riconoscimento della lingua italiana
     System.out.println("Lingua(en): " + scs.getLanguage(servers[i], "Not sure which exam to take? Try our online test to find out which English exam is right for you. It's quick, free and gives an instant score.")); //Test per verificare il riconoscimento dell'inglese
     NodeData root = scs.getClassificationTree(servers[i]); //Si fa dare l'albero di classificazione

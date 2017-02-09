@@ -48,6 +48,10 @@ Il Parser è un package di interfacciamento verso il progetto Apache TIKA con il
 * TesseractOCRConfig: Configurazione per accedere al Tesseact-OCR
 * TesseractOCRParser: TesseractOCRParser powered by tesseract-ocr engine (con qualche personalizzazione e bypass)
 
+## Enrichment
+Il package, formato al momento da una sola classe, permette di definire vari "driver" per leggere formati di sorgenti dati diverse che possono essere utilizzate come dataprovider durante la segmentazione.
+Al momento è implementata solo la lettura da file CSV.
+* CSVFileParser: Impelementa il parsing di un file CSV basato su org.apache.commons.csv
 
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/engine/)

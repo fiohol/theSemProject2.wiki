@@ -35,6 +35,7 @@ Nella cartelle di indice vengono memorizzati:
 - Il file di configurazione delle regole di segmentazione
 - La cartella dei datasources per l'arricchimento
 - La cartella dei backup
+
 ### OCR
 Il sistema utilizza Apache TIKA per trasformare documenti in testo.
 Il sistema di riconoscimento testo da documenti risultati da una scansione è il software Tesseract-OCR

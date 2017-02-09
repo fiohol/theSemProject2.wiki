@@ -21,7 +21,6 @@ Esempio
                 NodeData root = scs.getClassificationTree(servers[i]);
                 System.out.println("Albero:\n" + NodeData.getCSVDocument(root));
                 System.out.println("Test con file condiviso...");
-
                 String text = scs.getText(servers[i], file);
                 System.out.println("Testo: " + text);
                 System.out.println(scs.getFormattedHtml(servers[i], file));

@@ -9,6 +9,7 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 ## Esempio di utilizzo
 `SemClientService scs = new SemClientService("server:porta"); //Apre il canale con il server
+
 String[] servers = scs.getServers(); // Lista dei server
 for (int i = 0; i < servers.length; i++) { //Per ogni server testa tutti i metodi
     File file = new File("C:\\temp\\test.pdf"); //File PDF su cui testare le cose

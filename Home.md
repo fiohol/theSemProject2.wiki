@@ -26,7 +26,7 @@ Il server fa per voi se integrare l'**Engine** nella vostra applicazione diventa
 Compilatelo, si genererà automaticamente il .war che potete pubblicare su un semplice Tomcat 
 ### Client
 Il client è una libreria minimale che potete integrare nella vostra applicazione per accedere al server in modo del tutto trasparente. Compilatelo e poi integratelo nella vostra applicazione.
-#### Indice
+### Indice
 L'indice è una cartella di filesystem dove vengono memorizzate tutte le configurazioni per far funzionare il sistema.
 Nella cartelle di indice vengono memorizzati:
 - Un indice di lucene per ogni lingua (una cartella per ogni lingua)
@@ -35,6 +35,9 @@ Nella cartelle di indice vengono memorizzati:
 - Il file di configurazione delle regole di segmentazione
 - La cartella dei datasources per l'arricchimento
 - La cartella dei backup
-
+### OCR
+Il sistema utilizza Apache TIKA per trasformare documenti in testo.
+Il sistema di riconoscimento testo da documenti risultati da una scansione è il software Tesseract-OCR
+In fase di configurazione (sia del server che del configurator) viene richiesta la cartella dove Tesseract-OCR salva i file dopo aver fatto la conversione.
 
  

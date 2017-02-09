@@ -17,13 +17,28 @@ Il codice autogenerato non è tra i più belli, non rispetta parttern canonici e
 * AutoSuggestor: Implementa un suggeritore alla digitazione.
 * TagCloudPanel: Pannello per il tag clouding
 
-## Process
+### Process
 Package con utility per parallelizzare i processi e gestire code di alimentazione per processi in parallelo che scrivono una unica coda di risultati.
 * ReadClassifyWrite: Implementa un processo a doppia coda per gestire la lettura da Excel, la classificazione e la scrittura dei risultati
 * ReadExcelToTable: Legge un excel e lo carica nella tabella dei files
 * ReadFolderToTable: Gestisce il caricamento di tutti i documenti contenuti in una cartella di sistema operativo (e dei suoi figli) come righe della tabella files.
 * ReadSegmentWrite: Impelementa un processo a doppia coda per leggere i documenti, applicare il segmentatore in parallelo e scrivere il risultato
 * SegmentationExcelWriter: Scrive il risultato della segmentazione su un file excel.
+
+### Utils
+Package con utility per gestire i progessi legati alla pressione dei vari pulsanti di SemGui.
+* CapturesUtils: Gestisce tutti gli eventi grafici relativi alle catture
+* ChangedUtils: Gestisce gli eventi sul pannello dei cambiati
+* DataProvidersUtils: Gestisce gli eventi su dataprovider e dataprovider relationship
+* DictionaryUtils: Utility per gestire il dizionario
+* FilesAndSegmentsUtils: Gestisce gli eventi legate alla tabella dei files e dei segmenti
+* GuiUtils: Vari metodi gestiti dalla GUI messi a fattor compune
+* LuceneIndexUtils: Gestione grafica della manutezione dell'indice di lucene
+* PatternsUtils: Utility per la gestione degli eventi grafici legati ai patterns
+* RankUtils: Classe che gestisce gli eventi della tabella di definizione del rank
+* SegmentsUtils: Gestisce gli eventi di segmentazione
+* StopWordsUtils: Gestisce gli eventi grafici del pannello stopwords
+* TablesUtils: Gestisce gli eventi grafici sulla tabella
 
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/configurator/)

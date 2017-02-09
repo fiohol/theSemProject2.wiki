@@ -7,5 +7,7 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 * Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) e comunicare direttamente con il server
 * Installare il [server](https://github.com/fiohol/theSemProject2/wiki/Server) ed integrare nella propria applicazione il [Client](https://github.com/fiohol/theSemProject2/wiki/Client) (e i [commons](https://github.com/fiohol/theSemProject2/wiki/Commons)) in modo da non dover gestire direttamente la comunicazione
 
+I metodi esposti sono esattamente quelli del SemService del Server
+
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/client/)

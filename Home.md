@@ -41,4 +41,6 @@ Il sistema utilizza Apache TIKA per trasformare documenti in testo.
 Il sistema di riconoscimento testo da documenti risultati da una scansione è il software Tesseract-OCR
 In fase di configurazione (sia del server che del configurator) viene richiesta la cartella dove Tesseract-OCR salva i file dopo aver fatto la conversione.
 
+La versione di Tessart-OCR è disponbilile nel repository https://github.com/tesseract-ocr/tesseract
+Nel sito di progetto si rimanda anche alla versione scaricabile per Windows.
  

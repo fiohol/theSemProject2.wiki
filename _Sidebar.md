@@ -15,3 +15,5 @@
 [Compilazione] (https://github.com/fiohol/theSemProject2/wiki/Compilazione)
 
 [Integrare Engine in una applicazione] (https://github.com/fiohol/theSemProject2/wiki/Integrare-Engine)
+
+[Integrare il client per interrogare il server] (https://github.com/fiohol/theSemProject2/wiki/Usare-il-client)

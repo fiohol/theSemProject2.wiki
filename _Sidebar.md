@@ -1,9 +1,15 @@
 # The Sem Project 2
 [Home Page](https://github.com/fiohol/theSemProject2/wiki)
+
 [Commons] (https://github.com/fiohol/theSemProject2/wiki/Commons)
+
 [Engine] (https://github.com/fiohol/theSemProject2/wiki/Engine)
+
 [Configurator] (https://github.com/fiohol/theSemProject2/wiki/Configurator)
+
 [Server] (https://github.com/fiohol/theSemProject2/wiki/Server)
+
 [Client] (https://github.com/fiohol/theSemProject2/wiki/Client)
+
 ## Getting Started
 [Compilazione] (https://github.com/fiohol/theSemProject2/wiki/Compilazione)

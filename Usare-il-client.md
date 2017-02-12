@@ -183,6 +183,8 @@ Il tagcloud può essere chiamato su un testo o su un insieme di testi.
 
 `}`
 
+Per maggiori dettagli, fate riferimento alla pagina dove viene spiegato come integrare la parte server.
+
 ## Rank
 Il rank può essere istanziato nel server, aggiungendo o rimuovendo valutatori sul server di riferimento.
 

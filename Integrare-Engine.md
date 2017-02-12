@@ -77,7 +77,7 @@ Per avere la tecnologia di classificazione utilizzata
 `
 
 ## Segmentatore
- Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
+Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
 Come Parser e Classificator anche questo può essere instanziato una volta per tutte
 
 `SegmentEngine se = new SegmentEngine();`
@@ -108,3 +108,36 @@ Per avere in JSON gerarchico
 
 In ogni caso basta visualizzare il sorgente di **SegmentsUtils** per vedere come trattare i result.
 
+## Timeline
+Come fare ad avere una timeline. Basta passare il risultato della segmentazione.
+
+`String htmlTimeline = SegmentationUtils.getHtmlDurations(results);`
+
+L'html viene costruito in modo molto semplice. Se non si vuole usare l'html generato si può usare la Duration
+
+`DurationsMap durations = DurationsMap.getDurations(results);`
+
+Una volta che si ha la duration si possono fare le varie operazioni. Prima di tutto si possono estrarre le chiavi (ovvero le prime due colonne della tabella). La prima colonna è la tipologia, la seconda colonna è il valore.
+
+`List<Pair<String, String>> keys = durations.keySet();`
+
+Per avere l'elenco degli anni basta chiederli alla duration. Un metodo analogo fornisce l'elenco dei mesi
+
+`List<String> years = durations.getYearsList();`
+
+A questo punto ho la possibilità di definire tutte le colonne quindi mi basta scorrere per riga e vedere per ogni colonna cosa posso scrivere
+        
+`for (Pair<String, String> key : keys) {`
+
+Qui so se l'esperienza in questione era abiliatata per l'anno
+
+`Set<String> enabledYears = durations.getYears(key);`
+`for (String year : years) { `
+
+Scorro gli anni e faccio vedere se l'esperienza è ok...
+
+`if (enabledYears.contains(year))
+Do something
+}
+}
+`

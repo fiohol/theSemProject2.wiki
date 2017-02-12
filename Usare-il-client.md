@@ -8,8 +8,17 @@ I prerequisiti per far funzionare il sistema sono
 * Commons compilato
 * Engine compilato
 * Server compilato e correttamente deployato su Tomcat
-* Almento un ambiente sul server attivo
+* Almeno un ambiente sul server attivo
 * Client compilato ed integrato nel proprio progetto
 
-## Instanziare il client
-Come prima cosa è necessario istanziare il client nella propria applicazione. Questa è una operazione che si può fare 
+## Istanziare il client
+Come prima cosa è necessario istanziare il client nella propria applicazione. Questa è una operazione che si può fare  una volta per tutte durante il ciclo di vita del software. 
+Per istanziare il client è necessario conoscere URL e porta su cui il server gira. Non serve specificare nessun protocollo. Può essere utilizzato sia il nome che l'indirizzo IP.
+
+`SemClientService scs = new SemClientService("localhost:8084");`
+
+Per ottenere la lista di "istanze" che sono attive sul server la chiamata è
+
+`String[] servers = scs.getServers();`
+
+Il nome del "server" ovvero dell'istanza deve essere sempre utilizzato come parametro quando si chiedono servizi al server.

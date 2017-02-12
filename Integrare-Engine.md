@@ -36,7 +36,6 @@ Per istanziare il classificatore (posso farlo una sola volta nel ciclo di vita d
 Per istruire il classificatore devo passargli un indice di lucene, Dizionario delle stop words, lingua dell'analizzatore sintattico e fattore K del classificatre KNN
 
 `String indexFolder = "C:\\esempi\\indiceDiLucene";
-
 int knnFactor = 1;`
 
 L'inizializzazione può essere fatta una volta per tutte nel ciclo di vita del programma

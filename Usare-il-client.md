@@ -31,22 +31,30 @@ A questo punto tutto è molto semplice perché non ci si deve preoccupare di ist
 Il parser è quella componente dell'Engine che permette di estrarre testo dai documenti.
 E' stata implementata integrando il progetto [Apache Tika - a content analysis toolkit] (https://tika.apache.org/)
 
-La prima cosa da fare è istanziare il parser. Lo si può fare una volta per tutte all'inizializzazione del software.
-
-`DocumentParser dp = new DocumentParser();`
-
 A questo punto si è pronti per richiedere servizi a questo oggetto.
 Se voglio il testo a partire da un file mi basta semplicemente fare
 
-`String text = dp.getTextFromFile(new File("C:\\esempi\\esempio.docx"),"");`
+`String text = scs.getText(servers, new File("C:\\esempi\\esempio.docx"));`
+
+Naturalmente la cartella "C:\esempi" del client deve essere conosciuta con lo stesso nome anche dal server.
+Se client e server risiedono su macchine diverse, è possibile interrogare il server non passando il file ma passando un byte[] del contenuto del file. La stessa operazione presentata precedentemente può essere fatta nel seguente modo:
+
+`String text = scs.getText(servers, content);`
+
+Dove **content** è un byte[] che può essere ottenuto come:
+
+`RandomAccessFile raf = new RandomAccessFile(file, "r");`
+`byte[] content = new byte[(int) raf.length()];`
+`raf.read(content);`
+`raf.close();`
 
 Se voglio sapere la lingua in cui è scritto il testo mi basta fare
 
-`String language = dp.getLanguageFromText(text);`
+`String language = scs.getLanguage(server, text);`
 
 Se volessi avere la vista formatta (Html) di un testo mi basta fare
 
-`String formattedText = dp.getHtmlFromFile(new File("C:\\esempi\\esempio.docx"));`
+`String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
 
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
 

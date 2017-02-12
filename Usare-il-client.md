@@ -56,6 +56,10 @@ Se volessi avere la vista formatta (Html) di un testo mi basta fare
 
 `String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
 
+oppure 
+
+`String formattedText = scs.getFormattedHtml(server, content);`
+
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
 
 ## Classificatore

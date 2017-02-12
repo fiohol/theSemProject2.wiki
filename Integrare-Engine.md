@@ -76,5 +76,6 @@ Per avere la tecnologia di classificazione utilizzata
 }
 `
 
-
+## Segmentatore
+...
 

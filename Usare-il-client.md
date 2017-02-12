@@ -190,3 +190,8 @@ Per togliere un rank:
 
 `scs.clearEvaluations(server, "test");`
 
+## Informazioni del server
+Per avere informazioni del server basta utilizzare il metodo:
+
+`scs.getServerDetails(server);`
+

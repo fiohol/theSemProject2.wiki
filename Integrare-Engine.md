@@ -7,5 +7,7 @@ Di seguito alcuni esempi su come utilizzare i metodi più comuni direttamente tr
 
 ## Parser
 Il parser è quella componente dell'Engine che permette di estrarre testo dai documenti.
-E' stata implementata integrando il progetto APACHE TIKA https://tika.apache.org/
+E' stata implementata integrando il progetto [Apache Tika - a content analysis toolkit] (https://tika.apache.org/)
+
+
 

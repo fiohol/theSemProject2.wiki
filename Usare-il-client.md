@@ -59,7 +59,7 @@ Se volessi avere la vista formatta (Html) di un testo mi basta fare
 
 `String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
 
-oppure 
+oppure:
 
 `String formattedText = scs.getFormattedHtml(server, content);`
 
@@ -120,7 +120,7 @@ Se voglio segmentare un testo (senza classificare) mi basta fare:
 
 `json = scs.getSegmentation(server, text);`
 
-oppure in HTML
+oppure in HTML:
 
 `String html = scs.getFormattedHtml(server, text);`
 
@@ -128,7 +128,7 @@ un file:
 
 `json = scs.getSegmentation(server, new File("C:\\esempi\\esempio.docx"));`
 
-oppure in HTML
+oppure in HTML:
 
 `String html = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
 
@@ -136,7 +136,7 @@ un contenuto:
 
 `json = scs.getSegmentation(server, content);`
 
-oppure in HTML
+oppure in HTML:
 
 `String html = scs.getFormattedHtml(server, content);`
 
@@ -148,7 +148,7 @@ Immagini e contenuti extra sono binari presenti nei file originari. La loro estr
 
 `BufferedImage image = scs.getPicture(server, new File("C:\\esempi\\esempio.docx"));`
 
-da un contenuto
+da un contenuto:
 
 `BufferedImage image = scs.getPicture(server, content);`
 
@@ -195,6 +195,8 @@ Per aggiungere un rank:
 Per togliere un rank:
 
 `scs.clearEvaluations(server, "test");`
+
+I risultati della valutazione sono inclusi nel JSON o nell'HTML risultanti dalla segmentazione.
 
 ## Informazioni del server
 Per avere informazioni del server basta utilizzare il metodo:

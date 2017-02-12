@@ -20,7 +20,7 @@ contiene le classi
 * **TagCloudResults**: Gestice i risultati di una operazione di tag cloud
 
 ## Utils
-* **BSonUtils**: Utility per gestire il Document base di MongoDB
+* **BSonUtils**: Utility per gestire il Document base di MongoDB (ed in generale JSON)
 * **CommonUtils**: Utility varie per gestire XML e CSV
 * **DateUtils**: Utility per la gestione e il parsing delle date
 * **FinalBoolean**: Boolean final per essere utilizzato nei thread

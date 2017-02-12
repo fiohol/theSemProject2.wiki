@@ -141,3 +141,22 @@ Do something
 }
 }
 `
+
+## Immagini e contenuti
+mmagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
+
+`BufferedImage image = dp.getLargestImageFromFile(new File("C:\\esempi\\esempio.docx"));`
+
+Buffer image è un oggetto swing che può essere usato per fare streaming delle immagini.
+
+Da una BufferedImage si può salvare facilmente una immagine
+
+`File outputfile = new File("image.jpg");`
+`ImageIO.write(image, "jpg", outputfile);`
+
+Se si vogliono tutti i contenuti sottoforma di byte
+
+`Map<String, byte[]> map = dp.getInlinesContentFromFile(new File("C:\\esempi\\esempio.docx"));`
+
+Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
+

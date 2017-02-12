@@ -80,19 +80,21 @@ Per avere la tecnologia di classificazione utilizzata
  Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
 Come Parser e Classificator anche questo può essere instanziato una volta per tutte
 
-        SegmentEngine se = new SegmentEngine();
+SegmentEngine se = new SegmentEngine();
 
-        String model = "C:\\esempi\\segment.xml";
+Il modello deve essere scritto con il configurator. Normalmente si trova nella stessa cartella dell'indice, ma ovviamente, potete dire al sistema di usare il file di configurazione della segmentazione che più preferite:
 
-Inizializzo il segmentatore. Posso reinizializzarlo quante volte voglio
+String model = "C:\\esempi\\segment.xml";
 
-        se.init(model, me);
+La prima cosa da fare è inizializzare il segmentatore. Posso reinizializzarlo quante volte voglio. Con l'inizializzazione il sistema calcola e ottimizza i pattern delle espressioni regolari.
+
+se.init(model, me);
 
 Se voglio segmentare un testo (senza classificare) mi basta fare:
 
 Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));
 
-         Se voglio segmentare e classificare i segmenti marcati come classificabili:
+Se voglio segmentare e classificare i segmenti marcati come classificabili:
 
 Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));
 

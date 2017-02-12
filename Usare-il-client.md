@@ -63,24 +63,23 @@ oppure
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
 
 ## Classificatore
-Per istanziare il classificatore (posso farlo una sola volta nel ciclo di vita del software)
-        
-`MulticlassEngine me = new MulticlassEngine();`
+Per ottenere la struttura di classificazione posso chiedere:
 
-Per istruire il classificatore devo passargli un indice di lucene, Dizionario delle stop words, lingua dell'analizzatore sintattico e fattore K del classificatre KNN
+`NodeData root = scs.getClassificationTree(server);`
 
-`String indexFolder = "C:\\esempi\\indiceDiLucene";
-int knnFactor = 1;`
+Se voglio classificare un testo mi basta fare:
 
-L'inizializzazione può essere fatta una volta per tutte nel ciclo di vita del programma
+`List<ClassificationPath> cps = scs.getClassifications(server, "testo da classificare");`
 
-`me.init(indexFolder, knnFactor);`
+Se voglio classificare un file:
 
-Se voglio classificare il documento mi basta fare:
+`List<ClassificationPath> cps = scs.getClassifications(server, new File("C:\\esempi\\esempio.docx"));`
 
-`List<ClassificationPath> cps = me.bayesClassify(text, dp.getLanguageFromText(text));`
+Se voglio classificare un contenuto:
 
-Dato che posso avere più di una classificazione il risultato è una lista. Notate come la lingua del classificatore (secondo parametro) può essere facilmente estratta dal testo originario, semplicemente utilizzando il parser.
+`List<ClassificationPath> cps = scs.getClassifications(server, content);`
+
+Dato che posso avere più di una classificazione il risultato è una lista. 
 
 `for (ClassificationPath cp : cps) {`
 
@@ -112,35 +111,19 @@ Per avere la tecnologia di classificazione utilizzata
 
 ## Segmentatore
 Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
-Come Parser e Classificator anche questo può essere instanziato una volta per tutte
 
-`SegmentEngine se = new SegmentEngine();`
-
-Il modello deve essere scritto con il configurator. Normalmente si trova nella stessa cartella dell'indice, ma ovviamente, potete dire al sistema di usare il file di configurazione della segmentazione che più preferite:
-
-`String model = "C:\\esempi\\segment.xml";`
-
-La prima cosa da fare è inizializzare il segmentatore. Posso reinizializzarlo quante volte voglio. Con l'inizializzazione il sistema calcola e ottimizza i pattern delle espressioni regolari.
-
-`se.init(model, me);`
-
+Il modello deve essere scritto con il configurator. Normalmente si trova nella stessa cartella dell'indice.
 Se voglio segmentare un testo (senza classificare) mi basta fare:
 
-`Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));`
+`json = scs.getSegmentation(server, text);`
 
-Se voglio segmentare e classificare i segmenti marcati come classificabili:
+un file:
 
-`Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));`
+`json = scs.getSegmentation(server, new File("C:\\esempi\\esempio.docx"));`
 
-Passare i risultati non è immediato. Ma ci sono delle utilities per farlo. Per avere il tagging in HTML
+un contenuto:
 
-`String html = SegmentationUtils.getHtml(results, language);`
-
-Per avere in JSON gerarchico
-
-`JSONObject document = SegmentationUtils.getDocument(document, results2);`
-
-In ogni caso basta visualizzare il sorgente di **SegmentsUtils** per vedere come trattare i result.
+`json = scs.getSegmentation(server, content);`
 
 ## Timeline
 Come fare ad avere una timeline. Basta passare il risultato della segmentazione.

@@ -44,8 +44,11 @@ Se client e server risiedono su macchine diverse, è possibile interrogare il se
 Dove **content** è un byte[] che può essere ottenuto come:
 
 `RandomAccessFile raf = new RandomAccessFile(file, "r");`
+
 `byte[] content = new byte[(int) raf.length()];`
+
 `raf.read(content);`
+
 `raf.close();`
 
 Se voglio sapere la lingua in cui è scritto il testo mi basta fare

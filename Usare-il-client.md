@@ -157,6 +157,7 @@ Buffer image è un oggetto swing che può essere usato per fare streaming delle 
 Da una BufferedImage si può salvare facilmente una immagine
 
 `File outputfile = new File("image.jpg");`
+
 `ImageIO.write(image, "jpg", outputfile);`
 
 Se si vogliono tutti i contenuti sottoforma di byte

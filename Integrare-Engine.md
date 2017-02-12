@@ -143,7 +143,7 @@ Do something
 `
 
 ## Immagini e contenuti
-mmagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
+Immagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
 
 `BufferedImage image = dp.getLargestImageFromFile(new File("C:\\esempi\\esempio.docx"));`
 
@@ -160,3 +160,56 @@ Se si vogliono tutti i contenuti sottoforma di byte
 
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
 
+## Tag Cloud
+IL tag cloud è stato pensato per fare tagcloud su un testo o su più testi. La struttura è tread safe quindi può essere usata anche su più processi in parallelo. Per fare tagcloud per prima cosa si deve instanziare l'oggetto che conterrà la relazione parole, frequenze
+
+`TagCloudResults result = new TagCloudResults();`
+
+Se voglio fare un lavoro su un solo documento mi basta prendere il testo del documento e la sua lingua. Poi prosso prendermi l'analizzatore sintattico dal motore di classificazione.
+
+`MyAnalyzer analyzer = me.getAnalyzer(language);`
+
+Quindi tokenizzare il testo attraverso il Tokenizer
+
+`Tokenizer.getTagClasses(result, text, "", analyzer);`
+
+In result troverò i risultati. Se voglio tokenizzare più di un documento mi basta inizializzare il "result" una volta e poi ciclicamente chiamare il tokenizer
+
+`        for (int i = 0; i < 100; i++) {`
+            `Tokenizer.getTagClasses(result, "testo dell'i.esimo documento", "Identificativo_del_documento", analyzer);`
+        `}`
+
+Una volta ottenuto il result posso chiedere il Cloud (in formato OpenCloud). Il 100 passato come parametro identifica il numero massimo di tag che si vogliono. Se ci sono tanti documenti un numero ragionevole è tra i 150 e i 200. Su un documento singolo 50 dovrebbe essere ok.
+
+`        Cloud cloud = result.getCloud(100);`
+        `for (Tag tag : cloud.tags()) {`
+            `String parolaDaStampare = tag.getName();`
+
+Poi c'è lo score che può essere int, double, normalizzato o no
+
+`            int normScoreInt = tag.getNormScoreInt();`
+            `double normScoreDouble = tag.getNormScore();`
+            `int scoreInt = tag.getScoreInt();`
+
+E se serve anche il peso
+
+`            double weigth = tag.getWeight(); `
+
+I pesi possono essere usati per la grandezza del carattere ma possono essere usati anche per la colorazione in funzione dell'algoritmo di presentazione che si decide di scegliere.
+
+L'oggetto Tag Class contiene una serie di info aggiuntive oltre la frequenza
+
+`            TagClass tc = result.getTagClass(tag);`
+
+Ad esempio l'elenco di tutti i documentId che afferiscono a quel tag specifico
+
+`            Set<String> docIds = tc.getDocumentsId();`
+
+Oppure l'elenco delle parole che sono state normalizzate nel tag (ad esempio Consulenza e Consulenze sono sotto Consulenza)
+
+`            String toolTip = tc.getWordsString();`
+            `if (docIds.size() > 1) {`
+                `//DO Something (tipo metto il link)...`
+            `}`
+
+Faccio qualche cosa del tag tipo stamparlo a video....

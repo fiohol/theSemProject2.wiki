@@ -80,31 +80,31 @@ Per avere la tecnologia di classificazione utilizzata
  Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
 Come Parser e Classificator anche questo può essere instanziato una volta per tutte
 
-SegmentEngine se = new SegmentEngine();
+`SegmentEngine se = new SegmentEngine();`
 
 Il modello deve essere scritto con il configurator. Normalmente si trova nella stessa cartella dell'indice, ma ovviamente, potete dire al sistema di usare il file di configurazione della segmentazione che più preferite:
 
-String model = "C:\\esempi\\segment.xml";
+`String model = "C:\\esempi\\segment.xml";`
 
 La prima cosa da fare è inizializzare il segmentatore. Posso reinizializzarlo quante volte voglio. Con l'inizializzazione il sistema calcola e ottimizza i pattern delle espressioni regolari.
 
-se.init(model, me);
+`se.init(model, me);`
 
 Se voglio segmentare un testo (senza classificare) mi basta fare:
 
-Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));
+`Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));`
 
 Se voglio segmentare e classificare i segmenti marcati come classificabili:
 
-Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));
+`Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));`
 
 Passare i risultati non è immediato. Ma ci sono delle utilities per farlo. Per avere il tagging in HTML
 
-String html = SegmentationUtils.getHtml(results, language);
+`String html = SegmentationUtils.getHtml(results, language);`
 
 Per avere in JSON gerarchico
 
-JSONObject document = SegmentationUtils.getDocument(document, results2);
+`JSONObject document = SegmentationUtils.getDocument(document, results2);`
 
-In ogni caso basta visualizzare SegmentsUtils per vedere come trattare i result
+In ogni caso basta visualizzare il sorgente di **SegmentsUtils** per vedere come trattare i result.
 

@@ -182,13 +182,17 @@ In result troverò i risultati. Se voglio tokenizzare più di un documento mi ba
 Una volta ottenuto il result posso chiedere il Cloud (in formato OpenCloud). Il 100 passato come parametro identifica il numero massimo di tag che si vogliono. Se ci sono tanti documenti un numero ragionevole è tra i 150 e i 200. Su un documento singolo 50 dovrebbe essere ok.
 
 `        Cloud cloud = result.getCloud(100);`
+
         `for (Tag tag : cloud.tags()) {`
+
             `String parolaDaStampare = tag.getName();`
 
 Poi c'è lo score che può essere int, double, normalizzato o no
 
 `            int normScoreInt = tag.getNormScoreInt();`
+
             `double normScoreDouble = tag.getNormScore();`
+
             `int scoreInt = tag.getScoreInt();`
 
 E se serve anche il peso
@@ -208,8 +212,11 @@ Ad esempio l'elenco di tutti i documentId che afferiscono a quel tag specifico
 Oppure l'elenco delle parole che sono state normalizzate nel tag (ad esempio Consulenza e Consulenze sono sotto Consulenza)
 
 `            String toolTip = tc.getWordsString();`
+
             `if (docIds.size() > 1) {`
+
                 `//DO Something (tipo metto il link)...`
+
             `}`
 
 Faccio qualche cosa del tag tipo stamparlo a video....

@@ -1,0 +1,2 @@
+Se avete scelto di integrare direttamente l'Engine nel vostro progetto, sappiate che grazie a questa scelta potrete accedere ai servizi offerti dal motore attraverso API. Questo vi permetterà di avere un ambiente integrato e veloce ed un accesso diretto a tutti i metodi. Dall'altra parte ricordate che questo significa far girare il motore nella stessa VM della vostra applicazione e che dovrete portare con voi tutte le librerie di cui il motore necessita.
+Prestate attenzione ad eventuali problemi di compatibilità.

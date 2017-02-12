@@ -167,7 +167,7 @@ oppure a partire dal contenuto:
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
 
 ## Tag Cloud
-IL tag cloud è stato pensato per fare tagcloud su un testo o su più testi. La struttura è tread safe quindi può essere usata anche su più processi in parallelo. Per fare tagcloud per prima cosa si deve instanziare l'oggetto che conterrà la relazione parole, frequenze.
+Il tagcloud può essere chiamato su un testo o su un insieme di testi.
 
 `Cloud c = scs.tagCloud(server, text, 100);`
 
@@ -178,3 +178,15 @@ IL tag cloud è stato pensato per fare tagcloud su un testo o su più testi. La 
 `System.out.println(t.getName() + " " + t.getLink() + " " + t.getScore() + " " + t.getWeight());`
 
 `}`
+
+## Rank
+Il rank può essere istanziato nel server, aggiungendo o rimuovendo valutatori sul server di riferimento.
+
+Per aggiungere un rank:
+
+`scs.addEvaluation(server, "test", "Nome_Cattura", IRankEvaluator.EQUALS, "M", 0, 0, 0, "", 100);`
+
+Per togliere un rank:
+
+`scs.clearEvaluations(server, "test");`
+

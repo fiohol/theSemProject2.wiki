@@ -9,5 +9,7 @@ Se uno sviluppatore desidera integrare il motore ha così tre possibilità:
 
 I metodi esposti sono esattamente quelli del SemService del Server
 
+***
+
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/client/)

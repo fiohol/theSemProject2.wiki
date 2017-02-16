@@ -178,12 +178,12 @@ Da una BufferedImage si può salvare facilmente una immagine
 ```
 File outputfile = new File("image.jpg");
 ImageIO.write(image, "jpg", outputfile);
-
 ```
 
 Se si vogliono tutti i contenuti sottoforma di byte
-
-`Map<String, byte[]> map = dp.getInlinesContentFromFile(new File("C:\\esempi\\esempio.docx"));`
+```
+Map<String, byte[]> map = dp.getInlinesContentFromFile(new File("C:\\esempi\\esempio.docx"));
+```
 
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
 

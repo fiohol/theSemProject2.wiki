@@ -18,17 +18,17 @@ I prerequisiti per far funzionare il sistema sono
 ## Istanziare il client
 Come prima cosa è necessario istanziare il client nella propria applicazione. Questa è una operazione che si può fare  una volta per tutte durante il ciclo di vita del software. 
 Per istanziare il client è necessario conoscere URL e porta su cui il server gira. Non serve specificare nessun protocollo. Può essere utilizzato sia il nome che l'indirizzo IP.
-
-`SemClientService scs = new SemClientService("localhost:8084");`
-
+```
+SemClientService scs = new SemClientService("localhost:8084");
+```
 Per ottenere la lista di "istanze" che sono attive sul server la chiamata è
-
-`String[] servers = scs.getServers();`
-
+```
+String[] servers = scs.getServers();
+```
 Il nome del "server" ovvero dell'istanza deve essere sempre utilizzato come parametro quando si chiedono servizi al server.
-
-`String server = servers[0]; `
-
+```
+String server = servers[0]; 
+```
 A questo punto tutto è molto semplice perché non ci si deve preoccupare di istanziare Parser, Classificatori, Segmentatori etc. Tutto è gestito dal server. Lato client ci si deve preoccupare solo di chiedere servizi.
 
 ***
@@ -39,14 +39,14 @@ E' stata implementata integrando il progetto [Apache Tika - a content analysis t
 
 A questo punto si è pronti per richiedere servizi a questo oggetto.
 Se voglio il testo a partire da un file mi basta semplicemente fare
-
-`String text = scs.getText(servers, new File("C:\\esempi\\esempio.docx"));`
-
+```
+String text = scs.getText(servers, new File("C:\\esempi\\esempio.docx"));
+```
 Naturalmente la cartella "C:\esempi" del client deve essere conosciuta con lo stesso nome anche dal server.
 Se client e server risiedono su macchine diverse, è possibile interrogare il server non passando il file ma passando un byte[] del contenuto del file. La stessa operazione presentata precedentemente può essere fatta nel seguente modo:
-
-`String text = scs.getText(servers, content);`
-
+```
+String text = scs.getText(servers, content);
+```
 Dove **content** è un byte[] che può essere ottenuto come:
 ```
 RandomAccessFile raf = new RandomAccessFile(file, "r");
@@ -55,19 +55,17 @@ raf.read(content);
 raf.close();
 ```
 Se voglio sapere la lingua in cui è scritto il testo mi basta fare
-
-`String language = scs.getLanguage(server, text);`
-
+```
+String language = scs.getLanguage(server, text);
+```
 Se volessi avere la vista formatta (Html) di un testo mi basta fare
-
 ```
 String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));
 ```
-
 oppure:
-
-`String formattedText = scs.getFormattedHtml(server, content);`
-
+```
+String formattedText = scs.getFormattedHtml(server, content);
+```
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
 
 ***
@@ -76,7 +74,7 @@ Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete i
 Per ottenere la struttura di classificazione posso chiedere:
 
 `NodeData root = scs.getClassificationTree(server);`
-
+```
 Se voglio classificare un testo mi basta fare:
 ```
 List<ClassificationPath> cps = scs.getClassifications(server, "testo da classificare");
@@ -89,12 +87,10 @@ Se voglio classificare un contenuto:
 ```
 List<ClassificationPath> cps = scs.getClassifications(server, content);
 ```
-
 Dato che posso avere più di una classificazione il risultato è una lista. 
 ```
 for (ClassificationPath cp : cps) {
 ```
-
 Per la versione compatta posso usare:
 ```
   System.out.println(cp.toSmallClassString());
@@ -128,29 +124,29 @@ Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il c
 
 Il modello deve essere scritto con il configurator. Normalmente si trova nella stessa cartella dell'indice.
 Se voglio segmentare un testo (senza classificare) mi basta fare:
-
-`json = scs.getSegmentation(server, text);`
-
+```
+json = scs.getSegmentation(server, text);
+```
 oppure in HTML:
-
-`String html = scs.getFormattedHtml(server, text);`
-
+```
+String html = scs.getFormattedHtml(server, text);
+```
 un file:
-
-`json = scs.getSegmentation(server, new File("C:\\esempi\\esempio.docx"));`
-
+```
+json = scs.getSegmentation(server, new File("C:\\esempi\\esempio.docx"));
+```
 oppure in HTML:
-
-`String html = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
-
+```
+String html = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));
+```
 un contenuto:
-
-`json = scs.getSegmentation(server, content);`
-
+```
+json = scs.getSegmentation(server, content);
+```
 oppure in HTML:
-
-`String html = scs.getFormattedHtml(server, content);`
-
+```
+String html = scs.getFormattedHtml(server, content);
+```
 ***
 
 ## Timeline
@@ -160,24 +156,27 @@ Le informazioni di Duration sono inserite all'interno del JSON o nell'HTML risul
 
 ## Immagini e contenuti
 Immagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
-
-`BufferedImage image = scs.getPicture(server, new File("C:\\esempi\\esempio.docx"));`
-
+```
+BufferedImage image = scs.getPicture(server, new File("C:\\esempi\\esempio.docx"));
+```
 da un contenuto:
-
-`BufferedImage image = scs.getPicture(server, content);`
-
+```
+BufferedImage image = scs.getPicture(server, content);
+```
 Buffer image è un oggetto swing che può essere usato per fare streaming delle immagini.
-
 Da una BufferedImage si può salvare facilmente una immagine
 ```
 File outputfile = new File("image.jpg");
 ImageIO.write(image, "jpg", outputfile);
 ```
 Se si vogliono tutti i contenuti sottoforma di byte
-`Map<String, byte[]> map = scs.getImages(servers[i], new File("C:\\esempi\\esempio.docx"));`
+```
+Map<String, byte[]> map = scs.getImages(servers[i], new File("C:\\esempi\\esempio.docx"));
+```
 oppure a partire dal contenuto:
-`Map<String, byte[]> map = scs.getImages(servers[i], content);`
+```
+Map<String, byte[]> map = scs.getImages(servers[i], content);
+```
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
 
 ***
@@ -200,11 +199,14 @@ Per aggiungere un rank:
 scs.addEvaluation(server, "test", "Nome_Cattura", IRankEvaluator.EQUALS, "M", 0, 0, 0, "", 100);
 ```
 Per togliere un rank:
-`scs.clearEvaluations(server, "test");`
+```
+scs.clearEvaluations(server, "test");
+```
 I risultati della valutazione sono inclusi nel JSON o nell'HTML risultanti dalla segmentazione.
 
 ## Informazioni del server
 Per avere informazioni del server basta utilizzare il metodo:
-
-`scs.getServerDetails(server);`
+```
+scs.getServerDetails(server);
+```
 

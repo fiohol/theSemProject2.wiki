@@ -147,16 +147,18 @@ A questo punto ho la possibilità di definire tutte le colonne quindi mi basta s
 
 Qui so se l'esperienza in questione era abiliatata per l'anno
 
-`Set<String> enabledYears = durations.getYears(key);`
-`for (String year : years) { `
-
+```
+Set<String> enabledYears = durations.getYears(key);
+   for (String year : years) { 
+```
 Scorro gli anni e faccio vedere se l'esperienza è ok...
 
-`if (enabledYears.contains(year))
-Do something
+```
+   if (enabledYears.contains(year))
+      Do something
+   }
 }
-}
-`
+```
 
 ***
 

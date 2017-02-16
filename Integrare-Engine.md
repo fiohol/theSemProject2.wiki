@@ -226,18 +226,20 @@ Poi c'è lo score che può essere int, double, normalizzato o no
    int scoreInt = tag.getScoreInt();
 ```
 E se serve anche il peso
-
-`   double weigth = tag.getWeight(); `
-
+```
+   double weigth = tag.getWeight(); 
+```
 I pesi possono essere usati per la grandezza del carattere ma possono essere usati anche per la colorazione in funzione dell'algoritmo di presentazione che si decide di scegliere.
 
 L'oggetto Tag Class contiene una serie di info aggiuntive oltre la frequenza
-
-`   TagClass tc = result.getTagClass(tag);`
+```
+   TagClass tc = result.getTagClass(tag);
+```
 
 Ad esempio l'elenco di tutti i documentId che afferiscono a quel tag specifico
-
-`   Set<String> docIds = tc.getDocumentsId();`
+```
+   Set<String> docIds = tc.getDocumentsId();
+```
 
 Oppure l'elenco delle parole che sono state normalizzate nel tag (ad esempio Consulenza e Consulenze sono sotto Consulenza)
 

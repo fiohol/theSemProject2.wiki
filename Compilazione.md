@@ -1,5 +1,8 @@
 Tutte le classi sviluppate nel progetto sono documentate e ampiamente commentate.
 Nella cartella target di ogni sottoprogetto si trova la cartella apidocs con il javadoc generato.
+
+***
+
 ## Per partire
 Come prima cosa scaricate l'intero progetto.
 Se utilizzate Netbeans il progetto è già configurato come 5 progetti indipendenti.
@@ -26,7 +29,6 @@ Nella cartelle di indice vengono memorizzati:
 - Il file di configurazione delle regole di segmentazione
 - La cartella dei datasources per l'arricchimento
 - La cartella dei backup
-
 ### OCR
 Il sistema utilizza Apache TIKA per trasformare documenti in testo.
 Il sistema di riconoscimento testo da documenti risultati da una scansione è il software Tesseract-OCR

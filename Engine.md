@@ -10,6 +10,8 @@ Il testo può essere spezzato in Segmenti attraverso il motore di segmentazione 
 Il testo è estratto da file attraverso il Parser
 L'arricchimento permette di incrociare informazioni strutturate con le non strutturate presenti nel testo.
 
+***
+
 ## Classification
 Il package di classification si compone di classi al supporto della classificazione di un testo attraverso una versione custom del classificatore Bayesiano (e del classificatore KNN) offerti da Apache Lucene.
 * **IndexManager**: Classe per la gestione di tutti gli accessi (in scrittura e non solo) all'indice di lucene. L'indice di lucene è utilizzato per classificare e per indicizzare i contenuti dell'istruzione. Il sistema non gestice un solo indice ma gestisce n indici, uno per lingua, memorizzati come sottocartelle nella cartella di struttura.
@@ -19,6 +21,8 @@ Il package di classification si compone di classi al supporto della classificazi
 * **NothingFilter**: Filtro che non fa nulla E' utilizzato dal MyAnalyzer in funzione della lingua. Questo perché unendo in un unico filtro MyFilter i filtri base, con relative stopwords e stemming, di ogni lingua, alcuni filtri, come si può vedere dai sorgenti lucene, hanno un workflow a 3 passi, alcuni a 4 (per l'Italiano ad esempio si tolgono scarti ma si fa uno stemming avanzato, per l'inglese no). Dato che il MyFilter doveva essere uguale per tutti, la soluzione era far fare a tutte le lingue lo stesso numero di passi, implementando un filtro che "non fa nulla" per tutte quelle lingue dove nel passo "x" non era previsto nulla.
 * **Tokenizer**: Tokenizzatore di testi utilizzando l'analizzatore sintattico multilingua 
 * **TrainableNodeData**: Questo oggetto rappresenta un nodo gerarchico di classificazione con i relativi figli e i classificatori bayesiano e knn. Estende il NodeData presente nella libreria Commons.
+
+***
 
 ## Segmentation
 Il package contiene tutte le classi per il motore di segmentazione.
@@ -41,6 +45,8 @@ Questi due KPI si sono resi necessari per gestire i casi in cui a fronte di un d
 
 Il sottopackage GUI contiene invece tutte le classi per rappresentare graficamente (nell'editor di Configurazione) gli elementi di configurazione del motore. Queste classi sono in questo progetto e non nel progetto di configurator perché per ottimizzare i tempi, al momento dell'inizializzazione del sistema o al momento della lettura della configurazione da file, gli oggetti grafici vengono inizializzati contestualmente agli oggetti veri e propri ottimizzando tempo e memoria. Una possibile evoluzione del sistema potrebbe essere quella di spostare questo package nel package del Configurator gestendo tutta la parte di inizializzazione.
 
+***
+
 ## Parser
 Il Parser è un package di interfacciamento verso il progetto Apache TIKA con il fine di mettere a disposizione API semplici per la conversione in testo di documenti complessi.
 * **DocumentParser**: Parser basato su TIKA per estrarre contenuto da documenti
@@ -48,10 +54,14 @@ Il Parser è un package di interfacciamento verso il progetto Apache TIKA con il
 * **TesseractOCRConfig**: Configurazione per accedere al Tesseact-OCR
 * **TesseractOCRParser**: TesseractOCRParser powered by tesseract-ocr engine (con qualche personalizzazione e bypass)
 
+***
+
 ## Enrichment
 Il package, formato al momento da una sola classe, permette di definire vari "driver" per leggere formati di sorgenti dati diverse che possono essere utilizzate come dataprovider durante la segmentazione.
 Al momento è implementata solo la lettura da file CSV.
 * **CSVFileParser**: Impelementa il parsing di un file CSV basato su org.apache.commons.csv
+
+***
 
 ## Javadoc
 Accedi direttamente alla documentazione [apidocs](https://fiohol.github.io/theSemProject2-apidocs/engine/)

@@ -48,22 +48,21 @@ Se client e server risiedono su macchine diverse, è possibile interrogare il se
 `String text = scs.getText(servers, content);`
 
 Dove **content** è un byte[] che può essere ottenuto come:
-
-`RandomAccessFile raf = new RandomAccessFile(file, "r");`
-
-`byte[] content = new byte[(int) raf.length()];`
-
-`raf.read(content);`
-
-`raf.close();`
-
+```
+RandomAccessFile raf = new RandomAccessFile(file, "r");
+byte[] content = new byte[(int) raf.length()];
+raf.read(content);
+raf.close();
+```
 Se voglio sapere la lingua in cui è scritto il testo mi basta fare
 
 `String language = scs.getLanguage(server, text);`
 
 Se volessi avere la vista formatta (Html) di un testo mi basta fare
 
-`String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));`
+```
+String formattedText = scs.getFormattedHtml(server, new File("C:\\esempi\\esempio.docx"));
+```
 
 oppure:
 
@@ -79,46 +78,48 @@ Per ottenere la struttura di classificazione posso chiedere:
 `NodeData root = scs.getClassificationTree(server);`
 
 Se voglio classificare un testo mi basta fare:
-
-`List<ClassificationPath> cps = scs.getClassifications(server, "testo da classificare");`
-
+```
+List<ClassificationPath> cps = scs.getClassifications(server, "testo da classificare");
+```
 Se voglio classificare un file:
-
-`List<ClassificationPath> cps = scs.getClassifications(server, new File("C:\\esempi\\esempio.docx"));`
-
+```
+List<ClassificationPath> cps = scs.getClassifications(server, new File("C:\\esempi\\esempio.docx"));
+```
 Se voglio classificare un contenuto:
-
-`List<ClassificationPath> cps = scs.getClassifications(server, content);`
+```
+List<ClassificationPath> cps = scs.getClassifications(server, content);
+```
 
 Dato che posso avere più di una classificazione il risultato è una lista. 
-
-`for (ClassificationPath cp : cps) {`
+```
+for (ClassificationPath cp : cps) {
+```
 
 Per la versione compatta posso usare:
-
-`  System.out.println(cp.toSmallClassString());`
-
+```
+  System.out.println(cp.toSmallClassString());
+```
 Per la versione compatta ma con le %
-
-`  System.out.println(cp.toSmallString()); `
-
+```
+  System.out.println(cp.toSmallString()); 
+```
 Per la versione completa del classification path
-
-`  System.out.println(cp.toString());`
-
+```
+  System.out.println(cp.toString());
+```
 Per avere il path di classificazione
-
-`  String[] path = cp.getPath(); `
-
+```
+  String[] path = cp.getPath(); 
+```
 Per avere i punteggi di ogni livello
-
-`  double[] score = cp.getScore(); `
-
+```
+  double[] score = cp.getScore(); 
+```
 Per avere la tecnologia di classificazione utilizzata
-
-`  String technology = cp.getTechnology(); 
+```
+  String technology = cp.getTechnology(); 
 }
-`
+```
 
 ***
 
@@ -169,11 +170,10 @@ da un contenuto:
 Buffer image è un oggetto swing che può essere usato per fare streaming delle immagini.
 
 Da una BufferedImage si può salvare facilmente una immagine
-
-`File outputfile = new File("image.jpg");`
-
-`ImageIO.write(image, "jpg", outputfile);`
-
+```
+File outputfile = new File("image.jpg");
+ImageIO.write(image, "jpg", outputfile);
+```
 Se si vogliono tutti i contenuti sottoforma di byte
 
 `Map<String, byte[]> map = scs.getImages(servers[i], new File("C:\\esempi\\esempio.docx"));`
@@ -188,17 +188,13 @@ Il primo parametro della mappa è un fileName fittizio con tanto di estensione. 
 
 ## Tag Cloud
 Il tagcloud può essere chiamato su un testo o su un insieme di testi.
-
-`Cloud c = scs.tagCloud(server, text, 100);`
-
-`List<Tag> tags = c.allTags();`
-
-`for (Tag t : tags) {`
-
-`System.out.println(t.getName() + " " + t.getLink() + " " + t.getScore() + " " + t.getWeight());`
-
-`}`
-
+```
+Cloud c = scs.tagCloud(server, text, 100);
+List<Tag> tags = c.allTags();
+for (Tag t : tags) {
+   System.out.println(t.getName() + " " + t.getLink() + " " + t.getScore() + " " + t.getWeight());
+}
+```
 Per maggiori dettagli, fate riferimento alla pagina dove viene spiegato come integrare la parte server.
 
 ## Rank

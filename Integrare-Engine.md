@@ -106,11 +106,15 @@ La prima cosa da fare è inizializzare il segmentatore. Posso reinizializzarlo q
 
 Se voglio segmentare un testo (senza classificare) mi basta fare:
 
-`Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));`
+```
+Map<SegmentConfiguration, List<SegmentationResults>> results = se.getSegments(text, dp.getLanguageFromText(text));
+```
 
 Se voglio segmentare e classificare i segmenti marcati come classificabili:
 
-`Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));`
+```
+Map<SegmentConfiguration, List<SegmentationResults>> results2 = se.getSegments(text, me, dp.getLanguageFromText(text));
+```
 
 Passare i risultati non è immediato. Ma ci sono delle utilities per farlo. Per avere il tagging in HTML
 
@@ -174,6 +178,7 @@ Da una BufferedImage si può salvare facilmente una immagine
 ```
 File outputfile = new File("image.jpg");
 ImageIO.write(image, "jpg", outputfile);
+
 ```
 
 Se si vogliono tutti i contenuti sottoforma di byte
@@ -200,47 +205,47 @@ Quindi tokenizzare il testo attraverso il Tokenizer
 In result troverò i risultati. Se voglio tokenizzare più di un documento mi basta inizializzare il "result" una volta e poi ciclicamente chiamare il tokenizer
 
 ```
-        for (int i = 0; i < 100; i++) {
-            Tokenizer.getTagClasses(result, "testo dell'i.esimo documento", "Identificativo_del_documento", analyzer);
-        }
+for (int i = 0; i < 100; i++) {
+   Tokenizer.getTagClasses(result, "testo dell'i.esimo documento", "Identificativo_del_documento", analyzer);
+}
 ```
 
 Una volta ottenuto il result posso chiedere il Cloud (in formato OpenCloud). Il 100 passato come parametro identifica il numero massimo di tag che si vogliono. Se ci sono tanti documenti un numero ragionevole è tra i 150 e i 200. Su un documento singolo 50 dovrebbe essere ok.
 
 ```
-        Cloud cloud = result.getCloud(100);
-        for (Tag tag : cloud.tags()) {
-            String parolaDaStampare = tag.getName();
+Cloud cloud = result.getCloud(100);
+for (Tag tag : cloud.tags()) {
+   String parolaDaStampare = tag.getName();
 ```
 
 Poi c'è lo score che può essere int, double, normalizzato o no
 
 ```
-            int normScoreInt = tag.getNormScoreInt();
-            double normScoreDouble = tag.getNormScore();
-            int scoreInt = tag.getScoreInt();
+   int normScoreInt = tag.getNormScoreInt();
+   double normScoreDouble = tag.getNormScore();
+   int scoreInt = tag.getScoreInt();
 ```
 E se serve anche il peso
 
-`            double weigth = tag.getWeight(); `
+`   double weigth = tag.getWeight(); `
 
 I pesi possono essere usati per la grandezza del carattere ma possono essere usati anche per la colorazione in funzione dell'algoritmo di presentazione che si decide di scegliere.
 
 L'oggetto Tag Class contiene una serie di info aggiuntive oltre la frequenza
 
-`            TagClass tc = result.getTagClass(tag);`
+`   TagClass tc = result.getTagClass(tag);`
 
 Ad esempio l'elenco di tutti i documentId che afferiscono a quel tag specifico
 
-`            Set<String> docIds = tc.getDocumentsId();`
+`   Set<String> docIds = tc.getDocumentsId();`
 
 Oppure l'elenco delle parole che sono state normalizzate nel tag (ad esempio Consulenza e Consulenze sono sotto Consulenza)
 
 ```
-            String toolTip = tc.getWordsString();
-            if (docIds.size() > 1) {
-                //DO Something (tipo metto il link)...
-            }
+   String toolTip = tc.getWordsString();
+   if (docIds.size() > 1) {
+      //DO Something (tipo metto il link)...
+   }
 ```
 
 Faccio qualche cosa del tag tipo stamparlo a video....

@@ -72,8 +72,8 @@ Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete i
 
 ## Classificatore
 Per ottenere la struttura di classificazione posso chiedere:
-
-`NodeData root = scs.getClassificationTree(server);`
+```
+NodeData root = scs.getClassificationTree(server);
 ```
 Se voglio classificare un testo mi basta fare:
 ```

@@ -5,11 +5,15 @@ Una volta inserite tutte le librerie di Engine nel vostro progetto sarete pronti
 
 Di seguito alcuni esempi su come utilizzare i metodi più comuni direttamente tramite API.
 
+***
+
 ## Prerequisiti
 I prerequisiti per far funzionare il sistema sono
 * Commons compilato
 * Engine compilato
 * Almeno un indice istruito e regole di segmentazione create
+
+***
 
 ## Parser
 Il parser è quella componente dell'Engine che permette di estrarre testo dai documenti.
@@ -33,6 +37,8 @@ Se volessi avere la vista formatta (Html) di un testo mi basta fare
 `String formattedText = dp.getHtmlFromFile(new File("C:\\esempi\\esempio.docx"));`
 
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
+
+***
 
 ## Classificatore
 Per istanziare il classificatore (posso farlo una sola volta nel ciclo di vita del software)
@@ -82,6 +88,8 @@ Per avere la tecnologia di classificazione utilizzata
 }
 `
 
+***
+
 ## Segmentatore
 Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
 Come Parser e Classificator anche questo può essere instanziato una volta per tutte
@@ -113,6 +121,8 @@ Per avere in JSON gerarchico
 `JSONObject document = SegmentationUtils.getDocument(document, results2);`
 
 In ogni caso basta visualizzare il sorgente di **SegmentsUtils** per vedere come trattare i result.
+
+***
 
 ## Timeline
 Come fare ad avere una timeline. Basta passare il risultato della segmentazione.
@@ -148,6 +158,8 @@ Do something
 }
 `
 
+***
+
 ## Immagini e contenuti
 Immagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
 
@@ -165,6 +177,8 @@ Se si vogliono tutti i contenuti sottoforma di byte
 `Map<String, byte[]> map = dp.getInlinesContentFromFile(new File("C:\\esempi\\esempio.docx"));`
 
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
+
+***
 
 ## Tag Cloud
 IL tag cloud è stato pensato per fare tagcloud su un testo o su più testi. La struttura è tread safe quindi può essere usata anche su più processi in parallelo. Per fare tagcloud per prima cosa si deve instanziare l'oggetto che conterrà la relazione parole, frequenze

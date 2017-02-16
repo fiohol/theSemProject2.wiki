@@ -175,13 +175,9 @@ File outputfile = new File("image.jpg");
 ImageIO.write(image, "jpg", outputfile);
 ```
 Se si vogliono tutti i contenuti sottoforma di byte
-
 `Map<String, byte[]> map = scs.getImages(servers[i], new File("C:\\esempi\\esempio.docx"));`
-
 oppure a partire dal contenuto:
-
 `Map<String, byte[]> map = scs.getImages(servers[i], content);`
-
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
 
 ***
@@ -199,15 +195,12 @@ Per maggiori dettagli, fate riferimento alla pagina dove viene spiegato come int
 
 ## Rank
 Il rank può essere istanziato nel server, aggiungendo o rimuovendo valutatori sul server di riferimento.
-
 Per aggiungere un rank:
-
-`scs.addEvaluation(server, "test", "Nome_Cattura", IRankEvaluator.EQUALS, "M", 0, 0, 0, "", 100);`
-
+```
+scs.addEvaluation(server, "test", "Nome_Cattura", IRankEvaluator.EQUALS, "M", 0, 0, 0, "", 100);
+```
 Per togliere un rank:
-
 `scs.clearEvaluations(server, "test");`
-
 I risultati della valutazione sono inclusi nel JSON o nell'HTML risultanti dalla segmentazione.
 
 ## Informazioni del server

@@ -3,6 +3,8 @@ Il progetto del Client è stato studiato per permettere agli sviluppatori di uti
 
 Il client è stato pensato come un "driver" da installare in applicazione e da utilizzare. Il numero di librerie a corredo è minimo. Necessita naturalmente del progetto Commons.
 
+***
+
 ## Prerequisiti
 I prerequisiti per far funzionare il sistema sono
 * Commons compilato
@@ -10,6 +12,8 @@ I prerequisiti per far funzionare il sistema sono
 * Server compilato e correttamente deployato su Tomcat
 * Almeno un ambiente sul server attivo
 * Client compilato ed integrato nel proprio progetto
+
+***
 
 ## Istanziare il client
 Come prima cosa è necessario istanziare il client nella propria applicazione. Questa è una operazione che si può fare  una volta per tutte durante il ciclo di vita del software. 
@@ -26,6 +30,8 @@ Il nome del "server" ovvero dell'istanza deve essere sempre utilizzato come para
 `String server = servers[0]; `
 
 A questo punto tutto è molto semplice perché non ci si deve preoccupare di istanziare Parser, Classificatori, Segmentatori etc. Tutto è gestito dal server. Lato client ci si deve preoccupare solo di chiedere servizi.
+
+***
 
 ## Parser
 Il parser è quella componente dell'Engine che permette di estrarre testo dai documenti.
@@ -64,6 +70,8 @@ oppure:
 `String formattedText = scs.getFormattedHtml(server, content);`
 
 Il file in Input può essere uno qualsiasi dei file trattati da Tika. Se avete installato anche il software di OCR può essere anche un'immagine o un PDF contenente immagini.
+
+***
 
 ## Classificatore
 Per ottenere la struttura di classificazione posso chiedere:
@@ -112,6 +120,8 @@ Per avere la tecnologia di classificazione utilizzata
 }
 `
 
+***
+
 ## Segmentatore
 Il segmentatore può funzionare autonomamente o abbinato al classificatore. Il classificatore viene attivato se nel file di segmentazione c'è un segmento marcato come classificabile (la configurazione è fatta attraverso il Configurator).
 
@@ -140,8 +150,12 @@ oppure in HTML:
 
 `String html = scs.getFormattedHtml(server, content);`
 
+***
+
 ## Timeline
 Le informazioni di Duration sono inserite all'interno del JSON o nell'HTML risultanti dalla segmentazione.
+
+***
 
 ## Immagini e contenuti
 Immagini e contenuti extra sono binari presenti nei file originari. La loro estrazione è un processo parallelo perché, specie per i PDF il processo potrebbe essere lento. Per avere un'immagine la cosa più semplice è chiederla al parser chiedendo di avere il contenuto di tipo immagine più grande 
@@ -169,6 +183,8 @@ oppure a partire dal contenuto:
 `Map<String, byte[]> map = scs.getImages(servers[i], content);`
 
 Il primo parametro della mappa è un fileName fittizio con tanto di estensione. In base all'estensione si può capire il tipo di contenuto
+
+***
 
 ## Tag Cloud
 Il tagcloud può essere chiamato su un testo o su un insieme di testi.

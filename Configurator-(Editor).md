@@ -44,7 +44,7 @@ Per inizializzare il sistema è sufficiente fare click sul pulsante "Configurazi
 
 Si apre una popup che permette di inserire percorso dell'indice e percorso dell'OCR (non obbligatorio).
 
-Nota: Il sistema ricorda le ultime selezioni effettuate. Questo significa che alla riapertura del Configurator le impostazioni risulteranno quelle compilate all'ultimo utilizzo.
+> Nota: Il sistema ricorda le ultime selezioni effettuate. Questo significa che alla riapertura del Configurator le impostazioni risulteranno quelle compilate all'ultimo utilizzo.
 
 Per inizializzare il sistema basta fare click sul pulsante "Inizializza".
 
@@ -62,7 +62,7 @@ L'editor è stato pensato come una collezione di Pannelli di lavoro.
 Ad ogni pannello corrisponde uno specifico scopo ed una specifica funzionalità.
 La barra dei pulsanti in alto permette di gestire le funzionalità trasversali del configuratore.
 
-Nota: I pulsanti della barra superiore non sono attivi fintantoché il sistema non è inizializzato.
+>Nota: I pulsanti della barra superiore non sono attivi fintantoché il sistema non è inizializzato.
 
 
 

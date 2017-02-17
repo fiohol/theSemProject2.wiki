@@ -19,5 +19,12 @@ Per usi intensivi si consiglia di creare un piccolo script di start al fine di a
 ```
 java -Xmx6G -Xms6G -XX:+UseCompressedOops -jar openSem-configurator-1.0.jar
 ```
+# La struttura del Configurator Editor
+Il configurator è contemporanamente un tool di:
+- Uno strumento di configurazione del motore di classificazione
+- Uno strumento di configurazione del motore di segmentazione
+- Uno strumento di lavoro
+- Uno strumento di test e demo
 
+Queste tre aree vengono ritrovate in tutte le funzionalità messe a disposizione dell'editor.
 

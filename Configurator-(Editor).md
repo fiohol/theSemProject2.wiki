@@ -67,36 +67,36 @@ La barra dei pulsanti in alto permette di gestire le funzionalità trasversali d
 ## Pannello Storage
 Come già detto il pannello storage permette di gestire un insieme di documenti da segmentare e classificare.
 Ogni documento letto verrà segmentato dal sistema secondo la configurazione inserita nel "Model Editor" ed ogni segmento marcato come classificabile verrà classificato attraverso il classificatore Bayesiano.
-Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
 
 ## Pannello Segmenti
 Il pannello segmenti permette di lavorare sui segmenti generati dalla segmentazione dei documenti presenti nel pannello di storage.
 Come già detto, non è il documento ad essere classificato ma lo sono i suoi segmenti. Attraverso questo pannello è possibile verificare la qualità della segmentazione e la qualità della classificazione dei singoli segmenti.
 E' possibile inoltre utilizzare i segmenti stessi come istruzione dell'albero delle categorie di classificazione, gestire l'albero, creare nuove categorie o rimuovere le esistenti
-Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro. In parte è anche uno Strumento di Configurazione di Classificatore e Segmentatore
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro. In parte è anche uno Strumento di Configurazione di Classificatore e Segmentatore
 
 ## Pannello Cambiamenti
 Il pannello Cambiamenti permette di tenere traccia dei cambiamenti che si verificano a livello di segmentazione, classificazione, cattura valori tra un ciclo e l'altro di segmentazione.
 Si supponga di aver segmentato e classificato uno storage. Si supponga di aver lavorato nel pannello segmenti e di aver agito sull'indice di Lucene. Si supponga infine di aver raffinato alcune regole nel "Model Editor".
 Alla pressione del tasto "Segmenta e Classifica" necessariamente alcune cose varieranno. Nel pannello Cambiamenti tutto ciò che cambia viene evidenziato.
-Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro
 
 ## Pannello Copertura Catture
 Il pannello sintetizza a livello di Documento e di Segmento il tipo e i valori dei dati catturati attraverso le configurazioni inserite nel Model Editor, applicando la tecnica del Pattern Matching.
-Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
 
 ## Pannello di Classificazione
 In questo strumento interattivo è possibile inserire una descrizione libera e verificarne la classificazione.
 Si tratta di uno strumento molto utile per testare il comportamento del classificatore di Lucene e per fare qualche piccola Demo di Prodotto.
-Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
 
 ## Pannello di Segmentazione
 In questo strumento interattivo è possibile verificare gli effetti della segmentazione e della classificazione su un singolo Documento a partire da un file o da un testo.
 E' possibile anche elaborare in modalità batch il contenuto di una intera cartella.
-Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
 
 ## Pannello di Model Editor
 
-Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Segmentatore
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Segmentatore
 
 

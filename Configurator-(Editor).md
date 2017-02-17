@@ -1,8 +1,8 @@
 Il configurator è l'editor grafico per configurare il motore di classificazione e di segmentazione.
-L'editor permette infatti di:
-- Gestire gli indici di classificazione del classificatore Lucene
-- Gestire il file di configurazione del segmentatore
-- Gestire le configurazioni dei datasource di arricchimento
+L'editor permette infatti di configurare e gestire:
+- gli indici di classificazione del classificatore Apache Lucene
+- il file di configurazione del segmentatore
+- le configurazioni dei datasource di arricchimento
 
 L'editor agisce anche da "vestito grafico" del motore. Questo permette di utilizzare l'editor come strumento Client per utilizzare il motore per scopi molto limitati.
 
@@ -26,5 +26,10 @@ Il configurator è contemporanamente un tool di:
 - Uno strumento di lavoro
 - Uno strumento di test e demo
 
-Queste tre aree vengono ritrovate in tutte le funzionalità messe a disposizione dell'editor.
+Tutte le funzionalità messe a disposizione dell'editor sono state pensate per gestire queste aree.
+
+Le varie funzionalità sono nate in tempi diversi, con scopi diversi.
+Fin dall'inizio si è pensato allo strumento come ad uno strumento di test per testare la qualità della classificazione bayesiana a partire da un indice di esempi, attraverso il motore di Apache Lucene. Lo strumento si è evoluto nel tempo integrando varie estensioni con lo scopo di dare massima copertura a tutte le funzionalità.
+
+
 

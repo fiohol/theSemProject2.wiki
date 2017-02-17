@@ -96,7 +96,26 @@ E' possibile anche elaborare in modalità batch il contenuto di una intera carte
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
 
 ## Pannello di Model Editor
-
+Il Model Editor è uno strumento che permette di configurare il sistema di Segmentazione ed estrazione valori attraverso pattern matching.
+### Modello
+Un modello è un insieme di regole che permettono di segmentare (dividere) un documento ed estrarre informazioni.
+Le regole sono espresse attraverso espressioni regolari che costituiscono i così detti pattern pattern. 
+Il pattern matching è l'azione di controllo della presenza di un certo pattern all'interno di una stringa di caratteri.
+In un modello si trovano dizionari, tabelle, segmenti e catture.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Segmentatore
+
+## Pannello di Gestione Indice
+Costituito da tre sottopannelli la funzionalità permette di configurare e manutenere l'indice di lucene utilizzato dal classificatore.
+Dato che il sistema gestisce contemporanamente più lingue, il pannello permette di agire su ogni indice di ogni lingua.
+### Stopwords
+Il sottopannello Stopwords permette di gestire le parole di scarto per la lingua selezionata
+### Documenti Indice
+Il sottopannello permette di visualizzare, filtrare e cancellare (o spostare) i documenti che sono presenti nell'indice e che agiscono da esempio di classificazione per il motore Bayesiano.
+### Costruzione Indice
+Attraverso questa funzionalità è possibile istruire massivamente un indice di Lucene a partire da un foglio Excel strutturato.
+>Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Classificatore
+
+## Pannello System
+Il pannello di sistema è un pannello per la visualizzazione del log e degli eventi di sistema.
 
 

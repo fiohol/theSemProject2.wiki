@@ -67,7 +67,25 @@ L'editor è stato pensato come una collezione di Pannelli di lavoro.
 Ad ogni pannello corrisponde uno specifico scopo ed una specifica funzionalità.
 La barra dei pulsanti in alto permette di gestire le funzionalità trasversali del configuratore.
 
+![Pannello Superiore](topPanel.png)
+
 >Nota: I pulsanti della barra superiore non sono attivi fintantoché il sistema non è inizializzato.
+
+## Barra Superiore
+I pulsanti contenuti nella barra superiore rappresentaziono funzionalità trasversali del configuratore.
+I pulsanti sono:
+- Configurazione: per aprire il pannello di configurazione ed inizializzare il sistema
+- Salva Storage: per salvare il lavoro in formato .ser (oggetto java serializzato)
+- Segmenta e Classifica: applica le regole di segmentazione a tutti i documenti presenti nel pannello Storage e applica la classificazione a tutti i segmenti ottenuti dalla segmentazione
+- Segmenta: applica le regole di segmentazione a tutti i documenti presenti nel pannello Storage
+- Rank: apre il pannello per configurare i parametri di ranking
+- Interrompi: Interrompe una azione di classificazione o segmentazione in corso (si attiva solo se c'è attiva una operazione lunga)
+- Livello di classificazione: Permette di scegliere il livello dell'albero da cui il sistema di classificazione deve partire a classificare
+- Fattore K: fattore K per il classificatore KNN
+- Peso istruzione: Quando dal pannello Segmentazione o dal pannello indice si identifica un testo che deve essere usato come esempio per il classificatore bayesiano il testo viene utilizzato tante volte quanto il fattore di istruzione. Questo significa che se il fattore è 10 ogni documento darà vita a 10 esempi nell'indice.
+- Processori: Definisce il livello di parallelismo che l'applicazione deve tenere
+- Memoria: Da lo stato attuale della memoria
+- Garbage Collector: Permette di forzare un GC
 
 ## Pannello Storage
 Come già detto il pannello storage permette di gestire un insieme di documenti da segmentare e classificare.

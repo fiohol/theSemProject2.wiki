@@ -31,5 +31,8 @@ Tutte le funzionalità messe a disposizione dell'editor sono state pensate per g
 Le varie funzionalità sono nate in tempi diversi, con scopi diversi.
 Fin dall'inizio si è pensato allo strumento come ad uno strumento di test per testare la qualità della classificazione bayesiana a partire da un indice di esempi, attraverso il motore di Apache Lucene. Lo strumento si è evoluto nel tempo integrando varie estensioni con lo scopo di dare massima copertura a tutte le funzionalità.
 
+# Avvio dell'applicazione
+All'avvio dell'applicazione appare quella che è la consolle di lavoro che permette di gestire documenti da segmentare e classificare.
 
-
+## Inserimento della configurazione
+La prima cosa da fare è inserire la configurazione

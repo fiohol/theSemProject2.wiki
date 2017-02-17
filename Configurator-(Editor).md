@@ -118,4 +118,4 @@ Attraverso questa funzionalità è possibile istruire massivamente un indice di 
 ## Pannello System
 Il pannello di sistema è un pannello per la visualizzazione del log e degli eventi di sistema.
 
-
+![Home page](primaPagina.png)

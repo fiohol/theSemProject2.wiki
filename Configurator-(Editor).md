@@ -35,7 +35,7 @@ Fin dall'inizio si è pensato allo strumento come ad uno strumento di test per t
 All'avvio dell'applicazione appare quella che è la consolle di lavoro che permette di gestire documenti da segmentare e classificare.
 La pagina iniziale presenta il pannello dello Storage. 
 
-<img src="primaPagina.png" width="600">.
+<img src="primaPagina.png" width="1000">.
 
 Definiamo Storage un insieme di documenti (files) che si intende processare attraverso il motore.
 

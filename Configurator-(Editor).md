@@ -43,7 +43,7 @@ Definiamo Storage un insieme di documenti (files) che si intende processare attr
 La prima cosa da fare per iniziare ad utilizzare il Configurator è l'inizializzazione del sistema: dire al sistema dove si trova la cartella dell'indice e dire dove si trova la cartella dove il sistema OCR (Se installato) salva i suoi file di scambio.
 Per inizializzare il sistema è sufficiente fare click sul pulsante "Configurazione" in alto a destra.
 
-![Configurazione](configurazione.png)
+![](books.png) **Configurazione**
 
 Si apre una popup che permette di inserire percorso dell'indice e percorso dell'OCR (non obbligatorio).
 
@@ -95,7 +95,7 @@ I pulsanti e i controli sono:
 
 ![](cog.png) **Processori**: Definisce il livello di parallelismo che l'applicazione deve tenere
 
-- **Memoria**: Da lo stato attuale della memoria
+**Memoria**: Da lo stato attuale della memoria
 
 ![](compass.png) **Garbage Collector**: Permette di forzare un GC
 

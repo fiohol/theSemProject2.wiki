@@ -36,6 +36,7 @@ All'avvio dell'applicazione appare quella che è la consolle di lavoro che perme
 La pagina iniziale presenta il pannello dello Storage. 
 
 ![Home page](primaPagina.png)
+<img src="primaPagina.png" width="40%">.
 
 Definiamo Storage un insieme di documenti (files) che si intende processare attraverso il motore.
 

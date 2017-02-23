@@ -1,4 +1,12 @@
 Il **Pannello Storage** permette di lavorare su un insieme di documenti contemporaneamente e testare l'effettiva efficacia delle configurazioni di segmentazione e di classificazione.
+Una volta creato (o caricato) uno storage è sufficiente cliccare sul pulsante
+
+![Segmenta e Classifica](doc_resize.png) **Segmenta e classifica** per segmentare e classificare tutti i documenti caricati
+
+oppure sul pulsante
+
+![Segmenta](text_indent.png) **Segmenta** per segmentare i testi
+
 # Creazione di uno storage
 Uno storage può essere creato a partire da
 - Una cartella (e dalle sue sottocartelle) di file system

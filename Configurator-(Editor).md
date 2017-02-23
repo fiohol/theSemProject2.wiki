@@ -120,6 +120,8 @@ Si supponga di aver segmentato e classificato uno storage. Si supponga di aver l
 Alla pressione del tasto "Segmenta e Classifica" necessariamente alcune cose varieranno. Nel pannello Cambiamenti tutto ciò che cambia viene evidenziato.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro
 
+Maggiori dettagli alla pagina del [Pannello Cambiamenti] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Cambiamenti)
+
 ## Pannello Copertura Catture
 Il pannello sintetizza a livello di Documento e di Segmento il tipo e i valori dei dati catturati attraverso le configurazioni inserite nel Model Editor, applicando la tecnica del Pattern Matching.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.

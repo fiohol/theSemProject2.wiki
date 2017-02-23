@@ -65,11 +65,7 @@ Le colonne sono:
 - **Chk**: Check del segmento. 
 
 > I valori che la colonna **Chk** può assumere sono: 
-
-> **X** Marcato come corretto
-
-> **I** Ignorato
-
-> **C** Cambiato
-
-> **A** Allerta
+> - **X** Marcato come corretto
+> - **I** Ignorato
+> - **C** Cambiato
+> - **A** Allerta

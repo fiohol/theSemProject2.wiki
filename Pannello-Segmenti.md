@@ -75,9 +75,13 @@ Le colonne sono:
 > - **A** - Allerta
 
 Cliccando con il tasto sinistro o selezionando un singolo segmento i pannelli inferiori (classificazione e testi e tokens) vengono contestualizzati con i valori del segmento selezionato.
+Automaticamente il pannello 
 Con un doppio click il singolo segmento viene riclassificato.
 
 ##Pannello della classificazione
+Il pannello della classificazione presenta in forma di albero navigabile i percorsi di classificazione per ogni classificazione valida ottenuta dal segmento classificato. 
+
+>Cliccando sul nome della categoria l'albero delle categorie viene filtrato 
 
 ##Pannello dei Testi e Tokens
 Questo pannello è costituito da due Pannelli e da una barra degli strumenti.

@@ -61,3 +61,11 @@ Le colonne sono:
 - **Class2**: Classificazione secondaria
 - **Lingua**: Lingua del segmento
 - **Testo**: Testo del segmento 
+- **File**: Nome del file
+- **Chk**: Check del segmento. 
+
+> I valori che la colonna **Chk** può assumere sono: 
+**X** Marcato come corretto
+**I** Ignorato
+**C** Cambiato
+**A** Allerta

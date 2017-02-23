@@ -104,6 +104,8 @@ Come già detto il pannello storage permette di gestire un insieme di documenti 
 Ogni documento letto verrà segmentato dal sistema secondo la configurazione inserita nel "Model Editor" ed ogni segmento marcato come classificabile verrà classificato attraverso il classificatore Bayesiano.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
 
+Maggiori dettagli alla pagina del [Pannello Storage] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Storage)
+
 ## Pannello Segmenti
 Il pannello segmenti permette di lavorare sui segmenti generati dalla segmentazione dei documenti presenti nel pannello di storage.
 Come già detto, non è il documento ad essere classificato ma lo sono i suoi segmenti. Attraverso questo pannello è possibile verificare la qualità della segmentazione e la qualità della classificazione dei singoli segmenti.

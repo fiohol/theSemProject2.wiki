@@ -44,6 +44,8 @@ La barra dei pulsanti dell'area dei segmenti è una barra che contiene un insiem
 >Al termine di un processo di riclassificazione questo filtro viene selezionato automaticamente.
 
 - ![]() **Cancella filtri**: Rimuove tutti i filtri
-- ![]() **Ricerca nel testo**: Cerca nel testo una particolare parola o espressione regolare. Se si utilizza la sintassi: **__Class1:testo__** ricerca il testo nella prima colonna della classificazione. Se si utilizza **__Class2:testo__** cerca il testo nella seconda colonna della classificazione.
+- ![]() **Ricerca nel testo**: Cerca nel testo una particolare parola o espressione regolare. Se si utilizza la sintassi: 
+- - **__Class1:testo__** ricerca il testo nella prima colonna della classificazione. 
+- - **__Class2:testo__** cerca il testo nella seconda colonna della classificazione.
 
 > Il filtro non funziona se è in corso un processo di riclassificazione

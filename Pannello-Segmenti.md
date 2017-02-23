@@ -38,7 +38,11 @@ La barra dei pulsanti dell'area dei segmenti è una barra che contiene un insiem
 - ![](ui_slider_2.png) **Livello 1**: Filtra i segmenti la cui classificazione si è fermata al primo livello. Il sistema classifica i segmenti in modo gerarchico. Prima sul primo livello dell'albero, poi seleziona i nodi più attendibili (determinati come i nodi la cui probabilità di correttezza data dall'algoritmo bayesiano è maggiore di 1/numero_di_nodi_istruiti_nel_sottoramo. A questo punto l'algoritmo di classificazione viene applicato ai figli del nodo o dei nodi selezionati, fino ad arrivare ad una classificazione di foglia. Quando il sistema incontra classificazioni con probabilità inferiori alla soglia o comunque molto basse e molto lontane tra loro si ferma. 
 - ![](application_add.png) **Non marcati**: Filtra tutti i segmenti la cui classificazione non è ancora stata certificata dall'utente. Quando l'utente scorre i segmenti nella tabella dei segmenti può marcare un segmento come **Corretto**, **Da ignorare** o semplicemente togliere al segmento qualsiasi marcatura. 
 
-> La marcatura viene determinata usando i tasti **F1** per marcare come **corretto**, **F3** per togliere ogni marcatura, **F5** per marcare come **Ignorato**. La marcatura consiste in una lettera inserita nell'ultima colonna della tabella dei segmenti. La lettera **X** indica la corretta classificazione, la lettera **I** indica che il segmento va ignorato.
+> La marcatura viene determinata usando i tasti 
+> **F1** per marcare come **corretto**, 
+> **F3** per togliere ogni marcatura, 
+> **F5** per marcare come **Ignorato**. 
+> La marcatura consiste in una lettera inserita nell'ultima colonna della tabella dei segmenti. La lettera **X** indica la corretta classificazione, la lettera **I** indica che il segmento va ignorato.
 
 - ![](application_delete.png) **Ignorati**: Filtra i segmenti la cui classificazione deve essere ignorata. Normalmente un segmento ignorato è un segmento che contiene testo poco significativo ma che è stato estratto comunque dal segmentatore.
 - ![](application_edit.png) **Cambiati**: Filtra i segmenti la cui classificazione è cambiata nell'ultimo ciclo di classificazione (Lettera **C** nell'ultima colonna della tabella dei segmenti).
@@ -69,3 +73,15 @@ Le colonne sono:
 > - **I** - Ignorato
 > - **C** - Cambiato
 > - **A** - Allerta
+
+Cliccando con il tasto sinistro o selezionando un singolo segmento i pannelli inferiori (classificazione e testi e tokens) vengono contestualizzati con i valori del segmento selezionato.
+Con un doppio click il singolo segmento viene riclassificato.
+
+##Pannello della classificazione
+
+##Pannello dei Testi e Tokens
+Questo pannello è costituito da due Pannelli e da una barra degli strumenti.
+###Barra degli strumenti
+La barra degli strumenti continene i pulsanti:
+###Pannello del Testo
+###Pannello dei Token

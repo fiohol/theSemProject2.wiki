@@ -112,6 +112,8 @@ Come già detto, non è il documento ad essere classificato ma lo sono i suoi se
 E' possibile inoltre utilizzare i segmenti stessi come istruzione dell'albero delle categorie di classificazione, gestire l'albero, creare nuove categorie o rimuovere le esistenti
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro. In parte è anche uno Strumento di Configurazione di Classificatore e Segmentatore
 
+Maggiori dettagli alla pagina del [Pannello Segmenti](https://github.com/fiohol/theSemProject2/wiki/Pannello-Segmenti)
+
 ## Pannello Cambiamenti
 Il pannello Cambiamenti permette di tenere traccia dei cambiamenti che si verificano a livello di segmentazione, classificazione, cattura valori tra un ciclo e l'altro di segmentazione.
 Si supponga di aver segmentato e classificato uno storage. Si supponga di aver lavorato nel pannello segmenti e di aver agito sull'indice di Lucene. Si supponga infine di aver raffinato alcune regole nel "Model Editor".

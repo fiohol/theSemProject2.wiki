@@ -33,7 +33,26 @@ Se si desidera importare i dati da un file excel, il file excel deve rispettare 
 - **Colonna A** deve contenere il testo del documento
 - **Colonna B** l'eventuale valore di KPI (rappresentato in ultima colonna della tabella di storage) che si vuole dare al documento
 
+#Colonne della tabella di storage
+La tabella di storage presenta diverse colonne che assumono valori in funzione dei dati caricati:
+- **ID**: Id univoco dato al file (progressivo assegnato dal sistema)
+- **File**: Nome del file (nel caso di Excel il nome è il nome del file excel + id di riga)
+- **Lingua**: Lingua del documento identificata automaticamente dal parser
+- **#Segmenti**: Numero di segmenti identificati nel documento. Appena caricato un documento ha "0" segmenti. Solo dopo l'applicazione della segmentazione il sistema andrà ad aggiornare questo indicatore. 
+- **#Seg classificabili**: Numero di segmenti classificabili
+- **#Catture**: Numero di valori catturati dal processo di segmentazione
+- **#Frasi**: Numero di frasi (sentences) identificate nel documento
+- **#Classificazioni**: Numero di classificazioni che un documento ha ricevuto. Se il sistema è ben istruito il numero di classificazioni dovrebbe essere sempre maggiore (ma non troppo) o uguale al numero di Segmenti classificabili.
+- **Anteprima testo**: Primi caratteri del testo del documento
+- **KPI**: Valore arbitrario inserito dall'utente in fase di definizione dell'excel. Nel caso siano definite delle metriche di Rank dei documenti, il Rank viene inserito in questa colonna.
 
-- L'intestazione delle colonne deve essere sulla prima riga (che non viene così importata)
-- 
+##Funzioni sulla tabella di storage
+La tabella di storage è una tabella molto simile ad un file excel.
+Cliccando sulle intestazioni delle colonne è possibile riordinarne il contenuto.
+Inoltre cliccando su una singola riga il contenuto di tale riga viene meglio rappresentato nei due pannelli inferiori della pagina.
+###Pannello sinistro
+- Nel pannello **Segmentazione** viene rappresentato sottoforma di albero navigabile il documento. Ogni segmento diventa una cartella espandibile con all'interno il suo testo e le sue catture
+- Nel pannello **Catture** una tabella permette di capire - per ogni segmento - i nomi delle catture funzionanti e il loro valore
+
+###Pannello destro
 

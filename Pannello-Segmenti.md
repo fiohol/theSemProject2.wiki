@@ -55,3 +55,9 @@ La barra dei pulsanti dell'area dei segmenti è una barra che contiene un insiem
 
 ##Tabella dei segmenti
 La tabella dei segmenti contiene tutti i segmenti generati a partire dai documenti presenti nella tabella storage attraverso il processo di segmentazione (e classificazione)
+Le colonne sono:
+- **ID**: Identificativo del segmento costituito da [codice_documento].[progressivo_segmento]
+- **Class1**: Classificazione primaria
+- **Class2**: Classificazione secondaria
+- **Lingua**: Lingua del segmento
+- **Testo**: Testo del segmento 

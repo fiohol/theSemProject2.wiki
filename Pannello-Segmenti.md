@@ -93,5 +93,8 @@ Il pannello contiene una barra degli strumenti con  i pulsanti:
 - ![](html.png) **Google Translator**: traduce il testo selezionato con google translator
 
 >Anche in questo pannello cliccando con il tasto destro su una parola o un insieme di parole è possibile inserirle nel dizionario degli scarti
+
 ###Pannello dei Token
 Questo pannello contiene la versione tokenizzata del segmento.
+
+>Anche in questo pannello cliccando con il tasto destro su una parola o un insieme di parole è possibile inserirle nel dizionario degli scarti

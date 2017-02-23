@@ -1,11 +1,8 @@
 Il **Pannello Storage** permette di lavorare su un insieme di documenti contemporaneamente e testare l'effettiva efficacia delle configurazioni di segmentazione e di classificazione.
 Una volta creato (o caricato) uno storage è sufficiente cliccare sul pulsante
-
-![Segmenta e Classifica](doc_resize.png) **Segmenta e classifica** per segmentare e classificare tutti i documenti caricati
-
+-![Segmenta e Classifica](doc_resize.png) **Segmenta e classifica** per segmentare e classificare tutti i documenti caricati
 oppure sul pulsante
-
-![Segmenta](text_indent.png) **Segmenta** per limitarsi alla sola segmentazione dei testi
+-![Segmenta](text_indent.png) **Segmenta** per limitarsi alla sola segmentazione dei testi
 
 # Creazione di uno storage
 Uno storage può essere creato a partire da
@@ -23,8 +20,7 @@ L'importazione fa una prima grande elaborazione sul dataset oggetto di analisi: 
 Un file importato costituisce una riga nella tabella del pannello storage.
 Una volta importato lo storage è possibile salvarlo, salvandone tutto lo stato di elaborazione per poi riutilizzarlo anche in un secondo momento.
 Per salvare uno storage basta cliccare sul pulsante della barra superiore:
-
-![Salva](disk.png) **Salva storage**
+- ![Salva](disk.png) **Salva storage**
 
 ##Importare uno storage
 Per importare un dataset è sufficiente fare click sul pulsante

@@ -19,6 +19,7 @@ I nodi **istruiti** appaiono in colore **Nero**, i nodi non istruiti in colore *
 Cliccando sul simbolo **'+'** vicino al nome di ogni nodo si può espandere il sottoramo.
 
 Cliccando sul tasto destro del mouse sul nome di ogni nodo appare un menu contestualizzato che permette di fare diverse operazioni su un nodo:
+
 -![Elimina](cross.png) **Elimina [nome_del_nodo]**: Permette di eliminare un nodo e tutto l'eventuale sottoramo (e cancellare dall'indice tutti i documenti di esempio per quel nodo e sottoramo)
 -![Add](add.png) **Aggiungi nodo**: permette di aggiungere un nodo figlio al nodo corrente.
 

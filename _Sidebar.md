@@ -20,3 +20,4 @@
 
 [Configurator Editor User Manual] (https://github.com/fiohol/theSemProject2/wiki/Configurator-(Editor))
 - [Pannello Storage] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Storage)
+- [Pannello Segmenti] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Segmenti)

@@ -65,9 +65,13 @@ Inoltre cliccando su una singola riga il contenuto di tale riga viene meglio rap
 La barra del pannello storage presenta una serie di pulsanti che permettono di lavorare sul contenuto della tabella di storage.
 Pulsanti e funzionalità sono:
 - ![Carica](drive_go.png) **Carica dati**: Già dettagliato in precedenza
-- ![Esporta](page_excel.png) **Carica dati**: Esporta il contenuto della tabelle Storage, Segmenti e catture in un excel strutturato per fogli
+- ![Esporta](page_excel.png) **Esporta Excel**: Esporta il contenuto della tabelle Storage, Segmenti e catture in un excel strutturato per fogli
 - ![CD](asterisk_orange.png) **Cancella duplicati**: Permette di rimuovere dalla tabella storage tutti i documenti che risultano essere doppi e tenerne uno solo 
 - ![Cloud](eye.png) **Tag Cloud**: Esegue il tagcloud usando il testo di tutti i documenti della tabella storage
 - ![Frq](microphone.png) **Frequenze**: Permette di estrarre le frequenze delle parole (esclusi gli scarti per lingua) contenute nei documenti. Questa operazione permette di ottenere l'elenco delle parole più frequenti (raggruppate per classe). Una volta ottenuto l'elenco sarà possibile trasferire le parole (o il gruppo di parole) nel vocabolario degli scarti della lingua del documento
+- ![Rimuovi](cross.png) **Rimuovi filtri**: Permette di rimuovere tutti i filtri applicati sull'elenco dei documenti.
+- ![Non def](nuclear.png) **Catture non definite**: Permette di filtrare un elenco di documenti dove una cattura non ha agito, ovvero i documenti dove questa cattura non è valorizzata.
+- ![Cerca](magnifier.png) **Cerca nel testo**: Filtra (ed evidenzia) i documenti nel cui testo è contenuto quanto ricercato.
+
 
 

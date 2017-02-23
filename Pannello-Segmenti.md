@@ -52,3 +52,6 @@ La barra dei pulsanti dell'area dei segmenti è una barra che contiene un insiem
 **__Class2:testo__** cerca il testo nella seconda colonna della classificazione.
 
 > Il filtro non funziona se è in corso un processo di riclassificazione
+
+##Tabella dei segmenti
+La tabella dei segmenti contiene tutti i segmenti generati a partire dai documenti presenti nella tabella storage attraverso il processo di segmentazione (e classificazione)

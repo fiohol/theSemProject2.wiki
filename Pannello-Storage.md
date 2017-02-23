@@ -55,4 +55,13 @@ Inoltre cliccando su una singola riga il contenuto di tale riga viene meglio rap
 - Nel pannello **Catture** una tabella permette di capire - per ogni segmento - i nomi delle catture funzionanti e il loro valore
 
 ###Pannello destro
+- Nel pannello **Testo documento** il testo estratto dal documento viene presentato in formato piano (come se fosse Notepad)
+- Nel pannello **HTML** il risultato della segmentazione e classificazione viene presentato sottoforma di documento strutturato HTML
+- Nel pannello **Testo Formattato** il risultato del parsing viene presentato nel modo più somigliante possibile al documento originario (caratteri, dimensioni etc)
+
+> Selezionando una parola o più parole in uno qualsiasi dei pannelli e cliccando con il tasto destro del mouse appare un menu contestualizzato che permette di inserire la parola (o le parole) selezionata nel dizionario degli scarti della lingua in cui il documento è scritto.
+
+#Barra del **Pannello Storage**
+La barra del pannello storage presenta una serie di pulsanti che permettono di lavorare sul contenuto della tabella di storage.
+
 

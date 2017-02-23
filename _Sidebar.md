@@ -19,3 +19,4 @@
 [Integrare il client per interrogare il server] (https://github.com/fiohol/theSemProject2/wiki/Usare-il-client)
 
 [Configurator Editor User Manual] (https://github.com/fiohol/theSemProject2/wiki/Configurator-(Editor))
+- [Pannello Storage] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Storage)

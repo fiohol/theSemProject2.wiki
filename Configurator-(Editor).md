@@ -126,6 +126,8 @@ Maggiori dettagli alla pagina del [Pannello Cambiamenti] (https://github.com/fio
 Il pannello sintetizza a livello di Documento e di Segmento il tipo e i valori dei dati catturati attraverso le configurazioni inserite nel Model Editor, applicando la tecnica del Pattern Matching.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Lavoro.
 
+Maggiori dettagli alla pagina del [Pannello Copertura Catture] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Copertura-Catture)
+
 ## Pannello di Classificazione
 In questo strumento interattivo è possibile inserire una descrizione libera e verificarne la classificazione.
 Si tratta di uno strumento molto utile per testare il comportamento del classificatore di Lucene e per fare qualche piccola Demo di Prodotto.

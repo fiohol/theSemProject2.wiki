@@ -5,7 +5,7 @@ E' possibile infatti confermare le classificazioni, oppure usare i segmenti gene
 #Struttura 
 Il pannello è diviso in due grandi sezioni:
 - L'albero di classificazione a destra
-- La tabella dei segmenti a sinistra
+- L'area dei segmenti a sinistra
 
 #Albero di classificazione
 L'albero di classificazione è l'insieme dei Nodi all'interno dei quali è possibile classificare un segmento di testo.
@@ -23,5 +23,22 @@ Cliccando sul tasto destro del mouse sul nome di ogni nodo appare un menu contes
 - ![Add](add.png) **Aggiungi nodo**: permette di aggiungere un nodo figlio al nodo corrente. Attenzione: i nomi dei nodi sono chiave. Non è possibile avere due nodi con lo stesso nome.
 - ![Istruisci](flag_blue.png) **Istruisci**: appare solo quando è selezionato almeno un segmento. Utilizza il segmento, o i segmenti selezionati, per istruire il nodo. Nell'indice di istruzione vengono creati tanti documenti associati al nodo quanto è il numero specificato nella casella **Peso Istruzione** della barra superiore.
 
+#Area dei segmenti
+L'area dei segmenti è un'area che contiene:
+- Una barra dei pulsanti, in alto
+- La tabella dei segmenti, al centro
+- Il pannello di classificazione, in basso a sinistra
+- I pannelli dei testi e dei tokens, in basso a destra
 
-
+##Barra dei pulsanti
+La barra dei pulsanti dell'area dei segmenti è una barra che contiene un insieme di pulsanti che permettono di lavorare sui segmenti
+- ![]() **Classifica**:
+- ![]() **Frequenze**:
+- ![]() **Categoria**:
+- ![]() **Livello 1**:
+- ![]() **Non marcati**:
+- ![]() **Ignorati**:
+- ![]() **Cambiati**:
+- ![]() **Allerta**:
+- ![]() **Cancella filtri**:
+- ![]() **Ricerca nel testo**:

@@ -11,8 +11,14 @@ Il pannello è diviso in due grandi sezioni:
 L'albero di classificazione è l'insieme dei Nodi all'interno dei quali è possibile classificare un segmento di testo.
 Ogni nodo è istruito da **Esempi** contenuti nell'indice del classificatore.
 
-L'albero può essere navigato e può essere Filtrato per ricercare una categoria per nome.
-La ricerca può essere limitata alle sole categorie istruite (cioè alle sole categorie che hanno esempi) oppure a tutte le categorie. Il flag **Istruite** vicino alla casella di ricerca permette di stabilire il comportamento desiderato.
+L'albero può essere navigato e può essere Filtrato per ricercare un nodo per nome.
+La ricerca può essere limitata ai soli nodi istruiti (cioè i nodi che hanno esempi) oppure a tutti i nodi. Il flag **Istruite** vicino alla casella di ricerca permette di stabilire il comportamento desiderato.
 
-Le categorie **istruite** appaiono in colore **Nero**, le categorie non istruite in colore **Blu**.
+I nodi **istruiti** appaiono in colore **Nero**, i nodi non istruiti in colore **Blu**.
+
+Cliccando sul simbolo **'+'** vicino al nome di ogni nodo si può espandere il sottoramo.
+
+Cliccando sul tasto destro del mouse sul nome di ogni nodo appare un menu contestualizzato che permette di fare diverse operazioni su un nodo:
+-![Elimina](cross.png) **Elimina [nome_del_nodo]**: Permette di eliminare un nodo e tutto l'eventuale sottoramo (e cancellare dall'indice tutti i documenti di esempio per quel nodo e sottoramo)
+-![Add](add.png) **Aggiungi nodo**: permette di aggiungere un nodo figlio al nodo corrente.
 

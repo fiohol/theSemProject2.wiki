@@ -84,8 +84,14 @@ Il pannello della classificazione presenta in forma di albero navigabile i perco
 >Cliccando sul nome della categoria l'albero delle categorie viene filtrato 
 
 ##Pannello dei Testi e Tokens
-Questo pannello è costituito da due Pannelli e da una barra degli strumenti.
-###Barra degli strumenti
-La barra degli strumenti continene i pulsanti:
+Questo pannello è costituito da due Pannelli.
 ###Pannello del Testo
+Questo pannello contiene il testo originale del segmento.
+Il pannello contiene una barra degli strumenti con  i pulsanti:
+- ![](text_letter_omega.png) **Estrai Pattern**: genera una espressione regolare a partire dal testo selezionato. Se il testo non è selezionato genera una espressione regolare a partire da tutto il testo. L'espressione regolare può poi essere utilizzata per istruire una cattura selezionando la stessa dall'elenco delle catture.
+- ![](stop.png) **Estrai Stop Word**: sposta la parola selezionata o le parole selezionate nel dizionario degli scarti per lingua
+- ![](html.png) **Google Translator**: traduce il testo selezionato con google translator
+
+>Anche in questo pannello cliccando con il tasto destro su una parola o un insieme di parole è possibile inserirle nel dizionario degli scarti
 ###Pannello dei Token
+Questo pannello contiene la versione tokenizzata del segmento.

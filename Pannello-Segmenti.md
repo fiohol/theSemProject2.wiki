@@ -7,3 +7,12 @@ Il pannello è diviso in due grandi sezioni:
 - L'albero di classificazione a destra
 - La tabella dei segmenti a sinistra
 
+#Albero di classificazione
+L'albero di classificazione è l'insieme dei Nodi all'interno dei quali è possibile classificare un segmento di testo.
+Ogni nodo è istruito da **Esempi** contenuti nell'indice del classificatore.
+
+L'albero può essere navigato e può essere Filtrato per ricercare una categoria per nome.
+La ricerca può essere limitata alle sole categorie istruite (cioè alle sole categorie che hanno esempi) oppure a tutte le categorie. Il flag **Istruite** vicino alla casella di ricerca permette di stabilire il comportamento desiderato.
+
+Le categorie **istruite** appaiono in colore **Nero**, le categorie non istruite in colore **Blu**.
+

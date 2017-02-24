@@ -21,3 +21,13 @@ Cliccando con il tasto sinistro del mouse sul nome della tabella il pannello cen
 - l'elenco dei valori della tabella
 - la barra dei pulsanti della tabella
 
+##Barra dei pulsanti della tabella
+Le funzionalità sono:
+- ![] (bin_closed.png) **Elimina**: Elimina il valore selezionato
+- ![] (arrow_in.png) **Importa**: Importa la tabella da un file 
+- ![] (arrow_out.png) **Esporta**: Esporta la tabella su file
+- ![] (cross.png) **Elimina filtri**: Rimuove tutti i filtri
+- ![] (magnifier.png) **Cerca**: cerca nell'elenco dei pattern
+
+> Se il flag **Tabella da dataprovider** è selezionato, la tabella non risulta modificabile perché i suoi valori sono alimentati direttamente dal dataprovider. Se il flag è selezionato e viene poi de-selezionato, il contenuto della tabella viene cancellato
+#Menu tabella

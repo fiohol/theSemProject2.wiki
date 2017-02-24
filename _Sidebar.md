@@ -18,6 +18,11 @@
   * [Pannello di Classificazione](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Classificazione)
   * [Pannello di Segmentazione](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Segmentazione)
   * [Pannello di Model Editor](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Model-Editor)
+    - [Dizionario](https://github.com/fiohol/theSemProject2/wiki/Dizionario)
+    - [Catture] (https://github.com/fiohol/theSemProject2/wiki/Catture)
+    - [Segmenti] (https://github.com/fiohol/theSemProject2/wiki/Segmenti)
+    - [Tabelle] (https://github.com/fiohol/theSemProject2/wiki/Tabelle)
+    - [Data providers](https://github.com/fiohol/theSemProject2/wiki/Data-providers)
   * [Pannello Gestione Indice](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Gestione-Indice)
 
 

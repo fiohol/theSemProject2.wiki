@@ -78,5 +78,7 @@ Cliccando con il tasto destro del mouse sul nodo con il nome del segmento si apr
 #Catture
 Le catture a livello di segmento si definiscono allo stesso modo delle catture globali. Per maggiori dettagli andare sulla pagina delle [Catture Globali](https://github.com/fiohol/theSemProject2/wiki/Catture)
 
-
+#Formule
+Le formule servono per combinare assieme più catture tra di loro e possono agire prima o dopo la normalizzazione fatta dai data provider.
+In sostanza concatenano i contenuti di una o più catture tra loro e formattano il valore risultante.
 

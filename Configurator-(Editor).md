@@ -169,5 +169,9 @@ Maggiori dettagli nella pagina del [Pannello Gestione Indice](https://github.com
 
 ## Pannello System
 Il pannello di sistema è un pannello per la visualizzazione del log e degli eventi di sistema.
+Nella barra dei pulsanti sono presenti i pulsanti per:
+- ![](chart_curve.png) **Info Sistema**: Ottenere le info di sistema sul log
+- ![](compass.png) **Garbage collector**: Forzare il garbage collector
+
 
 

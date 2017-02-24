@@ -34,4 +34,14 @@ Ogni componente può avere o meno "figli".
 #Pannello di configurazione
 Il pannello centrale di configurazione contiene informazioni contestualizzate in funzione del nodo selezionato con un click del tasto sinistro sull'albero del modello.
 
+Nelle singole pagine di ogni funzionalità verrà descritto il contenuto del pannello contestualizzato.
+
+>Se il nodo selezionato non prevede configurazione nel pannello di configurazione vengono presentate delle istruzioni semplici da cui è stato tratto questo wiki.
+
+#Area di test
+L'area di test permette di testare l'efficacia del segmentatore su un testo.
+Il testo può essere inserito direttamente dall'utente nel pannello **Testo Documento**.
+Se nel **Pannello Segmentazione** è invece caricato un file, il pannello **Testo Documento** conterrà il testo, sempre modificabile, estratto dal file e il pannello **Testo Formattato** conterrà la versione formattata del file caricato.
+Il pannello **HTML** contiene il risultato della segmentazione.
+
  

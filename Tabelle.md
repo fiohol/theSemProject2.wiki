@@ -30,4 +30,8 @@ Le funzionalità sono:
 - ![] (magnifier.png) **Cerca**: cerca nell'elenco dei pattern
 
 > Se il flag **Tabella da dataprovider** è selezionato, la tabella non risulta modificabile perché i suoi valori sono alimentati direttamente dal dataprovider. Se il flag è selezionato e viene poi de-selezionato, il contenuto della tabella viene cancellato
+
 #Menu tabella
+Cliccando con il tasto destro del mouse sulla voce dell'albero del modello che contiene il nome della tabella si apre il menu contestualizzato con le voci:
+- ![] (application_edit.png) **Rinomina tabella**: Rinomina la tabella
+- ![] (cross.png) **Elimina tabella**: Elimina tabella

@@ -15,3 +15,5 @@
   * [Pannello Segmenti] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Segmenti)
   * [Pannello Cambiamenti] (https://github.com/fiohol/theSemProject2/wiki/Pannello-Cambiamenti)
   * [Pannello Copertura Catture](https://github.com/fiohol/theSemProject2/wiki/Pannello-Copertura-Catture)
+  * [Pannello di classificazione](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Classificazione)
+

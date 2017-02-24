@@ -87,6 +87,8 @@ Le colonne sono:
 
 > In Class1 e Class2 viene messo il valore della classificazione se diversa da quella per cui il documento è usato come esempio di istruzione, viene messo il valore **OK** se è uguale.
 
+Quando un documento viene selezionato sulla tabella, il pannello dei testi viene aggiornato con testo originario e testo tokenizzato.
+
 #Costruzione Indice
 Attraverso questa funzionalità è possibile istruire massivamente un indice di Lucene a partire da un foglio Excel strutturato.
 

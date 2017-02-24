@@ -94,10 +94,14 @@ La barra dei pulsanti del pannello di gestione delle definizioni include:
 
 > Al salvataggio viene sempre verificata la correttezza dell'espressione regolare inserita
 
-
-
-
 ##Menu della cattura
+Cliccando con il tasto destro del mouse sul nodo con il nome della cattura si apre il menu contestualizzato con le voci:
+- ![](doc_tag.png) **Aggiungi cattura**: per aggiungere una nuova cattura figlia della cattura stessa. Una cattura figlia agisce sul valore catturato dalla cattura padre. E' possibile costruire una gerarchia senza limiti.
+- ![](page_copy.png) **Copia cattura**: copia la cattura
+- ![](cut.png) **Taglia cattura**: taglia la cattura
+- ![](page_paste.png) **Incolla cattura**: per incollare una cattura precedentemente tagliata. Appare solo se prima viene tagliata una cattura
+- ![](application_edit.png) **Rinomina cattura**: per rinominare una cattura
+- ![](cross.png) **Elimina**: per eliminare una cattura (e tutti i suoi figli)
 
 #Creazione di un gruppo
 

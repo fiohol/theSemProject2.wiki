@@ -1,5 +1,7 @@
 Il pannello di copertura catture permette di verificare quali catture funzionano durante la segmentazione, che valori assumono e quali sono i documenti che presentano la cattura con quel valore.
 
+![](Copertura01.PNG)
+
 La pagina è costituita da tre sezioni:
 - La tabella delle catture
 - La tabella dei valori

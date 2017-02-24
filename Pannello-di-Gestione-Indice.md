@@ -46,6 +46,7 @@ La barra dei pulsanti dell'albero dei nodi prevede le funzionalità:
 - ![] (arrow_out.png) **Esporta**: Esporta la tabella su un file
 - ![] (magnifier.png) **Cerca**: Permette di filtrare l'albero dei nodi
 
+
 > I nodi ricercati possono essere tutti oppure solo quelli istruiti (con documenti associati). La modalità di ricerca dipende dal flag **Istruite**.
 
 

@@ -39,4 +39,45 @@ Un segmento è costituita da una serie di parametri:
 - **Multiple**: Yes/no. Se Yes il segmento è multiplo. Significa che nel documento possono apparire più segmenti di questo tipo (ad esempio gli articoli di una legge)
 - **Classify**: Yes/no. Se Yes il classificatore bayesiano agisce sul testo del segmento.
 
+##Tabella dei pattern
+La tabella dei pattern contiene l'elenco di tutti i pattern che definiscono l'inizio di un segmento. Un segmento termina non appena il sistema individua l'inizio di un segmento successivo.
+La tabella prevede le seguenti colonne:
+- **Pattern**: regex di identificazione del segmento
+Quando un utente clicca su un pattern, la definizione del pattern viene riportata nel pannello di definizione dei pattern.
+
+###Barra dei pulsanti
+La barra dei pulsanti della tabella  dei pattern è costituita da una serie di pulsanti che **agiscono sempre sul pattern selezionato**
+Le funzionalità sono:
+- ![] (bin_closed.png) **Elimina**: Elimina il pattern selezionato
+- Ci sono poi dei pulsanti che permettono di spostare più in alto o più in basso i pattern.
+
+>Nota:il motore appena trova un match si ferma nell'analizzare la cattura. Questo significa che i pattern più significativi e meno generici devono essere messi per primi.
+
+##Pannello di definizione del pattern
+Il pannello è costituito da una serie di campi utili alla costruzione di una definizione e da una barra dei pulsanti.
+Quando un pattern è selezionato nella tabella dei pattern il pannello viene popolato con i dati del pattern selezionato.
+Il pannello può essere usato anche per inserire un nuovo pattern.
+I componenti del pannello sono:
+- **Pattern**: espressione regolare che costituisce il pattern
+- **Testo di prova**: casella di testo dove è possibile verificare se l'espressione regolare scritta funzioni o meno.
+
+###Barra dei pulsanti
+La barra dei pulsanti del pannello di gestione delle definizioni include:
+- ![](add.png) **Aggiungi**: per aggiungere una nuova definizione. Di fatto azzera il pannello di gestione della definizione
+- ![](page_save.png) **Salva**: salva le modifiche fatte ad un pattern se si tratta di una modifica o inserisce il pattern nella tabella dei pattern se si tratta di una nuova creazione.
+- ![](page_white_swoosh.png) **Testa pattern**: testa la correttezza del pattern inserito
+- ![](sockets.png) **Verifica match**: testa il pattern inserito sul testo di prova
+
+> Al salvataggio viene sempre verificata la correttezza dell'espressione regolare inserita
+
+##Menu della cattura
+Cliccando con il tasto destro del mouse sul nodo con il nome della cattura si apre il menu contestualizzato con le voci:
+- ![](doc_tag.png) **Aggiungi cattura**: per aggiungere una nuova cattura figlia della cattura stessa. Una cattura figlia agisce sul valore catturato dalla cattura padre. E' possibile costruire una gerarchia senza limiti.
+- ![](page_copy.png) **Copia cattura**: copia la cattura
+- ![](cut.png) **Taglia cattura**: taglia la cattura
+- ![](page_paste.png) **Incolla cattura**: per incollare una cattura precedentemente tagliata. Appare solo se prima viene tagliata una cattura
+- ![](application_edit.png) **Rinomina cattura**: per rinominare una cattura
+- ![](cross.png) **Elimina**: per eliminare una cattura (e tutti i suoi figli)
+
+
 

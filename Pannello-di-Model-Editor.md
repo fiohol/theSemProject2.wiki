@@ -1,5 +1,7 @@
 Il Model Editor è uno strumento che permette di configurare il sistema di Segmentazione ed estrazione valori attraverso pattern matching.
 
+![](ModelEditor01.PNG)
+
 #Struttura
 La pagina è divisa in 3 aree verticali:
 - **L'albero del modello** a sinistra

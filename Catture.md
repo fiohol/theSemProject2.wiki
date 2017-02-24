@@ -11,6 +11,25 @@ Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Cat
 - ![](package.png) **Aggiungi gruppo catture**: per aggiungere un gruppo di catture come contenitore di catture dello stesso tipo. I gruppi non hanno nessuna funzionalità effettiva se non quella di creare ordine nell'albero del modello. Chiudendo un gruppo si nascondono tutte le catture in esso contenute.
 - ![](page_paste.png) **Incolla cattura**: per incollare una cattura precedentemente tagliata. Appare solo se prima viene tagliata una cattura
 
+#Creazione di una cattura
+Quando si crea una nuova cattura l'utente deve specificare solo il nome. Quando una cattura è creata appare una nuova sottocartella nella voce Catture dell'albero del modello (o una nuova voce sotto il gruppo di catture).
 
+#Modifica cattura
+Cliccando con il tasto sinistro del mouse sul nome della cattura il pannello centrale di configurazione presenta:
+- i dati di configurazione della cattura e relativa barra dei pulsanti
+- la tabella dei pattern e relativi pulsanti
+- il pannello per la definizione dei pattern
+
+##Dati di configurazione della cattura
+I dati di configurazione della cattura sono:
+- **Nome**: non modificabile. E' il nome della cattura
+
+##Menu della cattura
+
+#Creazione di un gruppo
+
+#Modifica del gruppo
+
+##Menu del gruppo
 
 > Le catture definite sotto il nodo **Catture** sono catture globali e possono agire su un numero definito di segmenti

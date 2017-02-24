@@ -59,9 +59,9 @@ La tabella prevede le seguenti colonne:
 - **#**: posizione del valore catturato nella regex. Se posto a 0 il sistema cattura come valore tutto ciò che matcha la regex. Se la regex è costituita da una sequenza di pattern racchiusi tra parentesi l'indice di cattura permette di catturare solo la parte che matcha il sottopattern
 - **Norm**: versione normalizzata del valore. Una volta catturato un valore questo può essere normalizzato con un valore fisso
 
-Quando un utente clicca su un pattern, la definizione del pattern viene riportata nel pannello di definizione dei pattern
+Quando un utente clicca su un pattern, la definizione del pattern viene riportata nel pannello di definizione dei pattern.
 
-###Pannello della gestione della definizione del pattern
+###Pannello di definizione del pattern
 Il pannello è costituito da una serie di campi utili alla costruzione di una definizione e da una barra dei pulsanti.
 Quando un pattern è selezionato nella tabella dei pattern il pannello viene popolato con i dati del pattern selezionato.
 Il pannello può essere usato anche per inserire un nuovo pattern.
@@ -70,6 +70,8 @@ I componenti del pannello sono:
 - **Cattura**: indice della cattura (0 se si vuole catturare tutto ciò che matcha)
 - **Normalizzata**: eventuale valore normalizzato da inserire nella cattura in caso di match
 - **Testo di prova**: casella di testo dove è possibile verificare se l'espressione regolare scritta funzioni o meno.
+
+> Per chiarire meglio il funzionamento dell'indice di cattura si consideri questo esempio. Si supponga di dover estrarre il mese da una data nel formato gg/mm/aaaa. Il pattern di cattura potrà essere scritto come (\d\d)/(\d\d)/(\d\d\d\d). Se l'indice di cattura è 0 viene estratto come valore l'intera data. Se l'indice di cattura è 1 viene estratto il giorno, se è 2 viene estratto il mese...
 
 ####Barra dei pulsanti
 La barra dei pulsanti del pannello di gestione delle definizioni include:

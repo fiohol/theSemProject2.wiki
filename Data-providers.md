@@ -79,4 +79,25 @@ Il sistema funziona in questo modo: definiti i campi chiave della relazione, il 
 >Si tratta di fatto di un **Cerca verticale** che usa come chiave i valori trovati nel segmento e come valor i valori marcati come importati
 
 ##Creazione di una relazione
-Per creare una relazione è sufficiente specificarne il nome.
+Per creare una relazione è sufficiente specificarne il nome. La relazione appare come figlio del dataprovider nell'albero del modello.
+
+##Modifica di una relazione di dataprovider
+La modifica di una relazione avviene attraverso il pannello centrale.
+I dati della relazione vengono caricati nel pannello centrale quando l'utente clicca sul nome della relazione con il tasto sinistro del mouse.
+
+###Dati di configurazione della relazione
+Una relazione è costituita da una serie di parametri:
+- **Il segmento di azione**: segmento in cui la relazione agisce
+- **Prevalenza sulle catture**: decide chi vince tra dataprovider o cattura quando, a seguito di un match il valore contenuto nel dataprovider contrasta con il valore già presente in cattura.
+
+La tabella di mappatura risulterà già compilata con tutti i campi del dataprovider.
+
+Quello che deve fare l'utente è, per ogni campo, decidere se il campo è 
+- Chiave
+- Importato (non contrasta con il fatto di essere chiave)
+- Ignorato
+e decidere quali siano le catture che il campo del dataprovider deve matchare o sostituire.
+
+Cliccando con il tasto sinistro su una riga della tabella di mappatura, il pannello di configurazione sottostante assume i valori definiti nella riga e permette di modificarli.
+
+Ogni modifica deve essere confermata con la pressione del tasto ![](page_save.png) **Salva**.

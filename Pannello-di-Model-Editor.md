@@ -1,14 +1,5 @@
 Il Model Editor è uno strumento che permette di configurare il sistema di Segmentazione ed estrazione valori attraverso pattern matching.
 
-#Modello
-Un modello è un insieme di regole che permettono di segmentare (dividere) un documento ed estrarre informazioni. Le regole sono espresse attraverso espressioni regolari che costituiscono i così detti pattern. Il pattern matching è l'azione di controllo della presenza di un certo pattern all'interno di una stringa di caratteri.
-In un modello si trovano:
-- [Dizionario](https://github.com/fiohol/theSemProject2/wiki/Dizionario)
-- [Catture] (https://github.com/fiohol/theSemProject2/wiki/Catture)
-- [Segmenti] (https://github.com/fiohol/theSemProject2/wiki/Segmenti)
-- [Tabelle] (https://github.com/fiohol/theSemProject2/wiki/Tabelle)
-- [Data providers](https://github.com/fiohol/theSemProject2/wiki/Data-providers)
-
 #Struttura
 La pagina è divisa in 3 aree verticali:
 - **L'albero del modello** a sinistra
@@ -23,16 +14,20 @@ E' inoltre presente una barra dei pulsanti con le seguenti funzionalità:
 - ![](arrow_undo.png) **Reset**: resetta le modifiche apportate ricaricando il modello salvato
 
 #Albero del modello
-L'albero del modello rappresenta una versione navigabile della configurazione del modello.
-Contiene una radice non modificabile e 5 cartelle principali:
-- Dizionario
-- Catture
-- Segmenti
-- Tabelle
-- Data providers
+##Modello
+Un modello è un insieme di regole che permettono di segmentare (dividere) un documento ed estrarre informazioni. Le regole sono espresse attraverso espressioni regolari che costituiscono i così detti pattern. Il pattern matching è l'azione di controllo della presenza di un certo pattern all'interno di una stringa di caratteri.
+In un modello si trovano:
+- [Dizionario](https://github.com/fiohol/theSemProject2/wiki/Dizionario)
+- [Catture] (https://github.com/fiohol/theSemProject2/wiki/Catture)
+- [Segmenti] (https://github.com/fiohol/theSemProject2/wiki/Segmenti)
+- [Tabelle] (https://github.com/fiohol/theSemProject2/wiki/Tabelle)
+- [Data providers](https://github.com/fiohol/theSemProject2/wiki/Data-providers)
 
-Cliccando con il tasto sinistro del mouse su ogni una di queste cartelle il pannello centrale riporta le configurazioni (se possibile) dei singoli componenti
+L'albero del modello rappresenta una versione navigabile della configurazione del modello.
+Contiene una radice non modificabile e 5 cartelle principali corrispondenti ogni una ai singoli elementi che compongono un modello.
+
+>Cliccando con il tasto sinistro del mouse su ogni una di queste cartelle il pannello centrale riporta le configurazioni (se possibile) dei singoli componenti
 Ogni componente può avere o meno "figli". 
 
-Cliccando con il tasto destro del mouse su ogni una di queste cartelle si apre un menu personalizzato che permette di agire sugli elementi specifici contenuti nella cartella stessa.
+>Cliccando con il tasto destro del mouse su ogni una di queste cartelle si apre un menu personalizzato che permette di agire sugli elementi specifici contenuti nella cartella stessa.
  

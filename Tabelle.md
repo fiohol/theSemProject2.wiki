@@ -6,7 +6,7 @@ Come le definizioni del dizionario le tabelle possono essere utilizzate come ele
 
 >Una tabella può essere riferita con la sintassi #nome_tabella.
 
-#Menu Tabella
+#Menu Tabelle
 Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Tabelle** si apre il menu contestualizzato con la voce:
 - ![](table.png) **Aggingi tabella**: Aggiungere una nuova tabella
 Cliccando sulla voce si può aggiungere una nuova tabella

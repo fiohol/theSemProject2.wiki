@@ -140,6 +140,9 @@ In questo strumento interattivo è possibile verificare gli effetti della segmen
 E' possibile anche elaborare in modalità batch il contenuto di una intera cartella.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
 
+Maggiori dettagli nella pagina del [Pannello di Segmentazione]
+(https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Segmentazione)
+
 ## Pannello di Model Editor
 Il Model Editor è uno strumento che permette di configurare il sistema di Segmentazione ed estrazione valori attraverso pattern matching.
 ### Modello

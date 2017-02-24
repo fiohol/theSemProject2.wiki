@@ -1,4 +1,7 @@
 Il pannello di classificazione è un pannello "Demo" dove si può testare la qualità del classificatore bayesiano.
+
+![](Classificazione01.PNG)
+
 E' costituito da due sezioni:
 - Albero navigabile di classificazione
 - Area del testo

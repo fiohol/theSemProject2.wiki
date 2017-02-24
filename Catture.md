@@ -30,9 +30,25 @@ I dati di configurazione della cattura sono:
   - Integer
   - Number
   - Boolean
-- **Format**: pattern di tipo String.format per formattare il valore catturato
+- **Format**: pattern di tipo String.format per formattare il valore catturato. Se la cattura è di tipo Boolean il valore specificato nel campo FORMAT viene assunto come valore nel caso di "true".
 - **Scope**: può assumere i valori **Local** o **Sentence** a seconda che si desideri che la cattura funzioni per "riga" o per "frase".
-- **Temporanea**: se flaggato la cattura perde il suo valore appena termina la fase di segmentazione. Una cattura temporanea è utile quando si vuole poi lavorare ulteriormente sul suo valore. E' possibile infatti creare **catture figlie di catture** ovvero catture che agiscono (a questo punto solo a livello local) sul valore estratto da una cattura più ampia. In questo caso le catture foglia sono materializzate e quelle ai livelli intermedi normalmente sono temporanee.
+- **Temporanea**: se flaggato la cattura perde il suo valore appena termina la fase di segmentazione. Una cattura temporanea è utile quando si vuole poi lavorare ulteriormente sul suo valore. E' possibile infatti creare **catture figlie di catture** ovvero catture che agiscono (a questo punto solo a livello local) sul valore estratto da una cattura più ampia. 
+- **Inizio periodo**: si attiva solo se la cattura è di tipo DATA. Se flaggato la data catturata è identificata come data di inizio periodo.
+- **Fine periodo**: si attiva solo se la cattura è di tipo DATA. Se flaggato la data catturata è identificata come data di fine periodo.
+- **Non sovrascrivere**: se flaggato non sovrascrive il valore della cattura se già valorizzato.
+
+>Una cattura esiste in quanto esistono i suoi pattern che la definiscono. Una cattura senza pattern definiti non è una cattura.
+
+##Barra dei pulsanti della cattura
+La barra dei pulsanti della definizione cattura prevede:
+- ![](application_link.png) **Segmenti**: Permette di definire su quali segmenti o sottosegmenti la cattura agisce
+- ![](cross_shield.png) **Blocchi**: Permette di definire quali catture l'eventuale valorizzazione della cattura in oggetto vada a bloccare. Ci possono essere casi, infatti, in cui le catture possano avere pattern ambigui o essere una specifica dell'altra. Se si verifica la situazione più specifica, si può bloccare la situazione più generica
+- ![](sitemap.png) **Classificazione": Permette di selezionare un Nodo dell'albero di classificazione dove classificare il segmento se la cattura ha successo
+
+
+
+
+
 
 
 ##Menu della cattura

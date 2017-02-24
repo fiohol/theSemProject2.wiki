@@ -43,7 +43,7 @@ Un dataprovider può essere istanziato una volta ed essere utilizzato tante volt
 
 >La sorgente di un data provider è costituito da un file CSV. Il dataprovider viene poi materializzato all'interno della cartella dell'indice sottoforma di indice di Lucene.
 
-##Menu DataProviders
+##Menu Data Providers
 Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Data providers** si apre il menu contestualizzato con la voce:
 - ![](plug.png) **Aggingi provider**: Aggiungere un nuovo data provider
 Cliccando sulla voce si può aggiungere un nuovo dataprovider
@@ -100,6 +100,9 @@ Esiste una barra dei pulsanti che permette di:
 - ![](add.png) **Nuovo**: partire con la definizione di un nuovo campo
 - ![](page_save.png) **Salva**: salvare le modifiche effettuate sul campo
 
-
+##Menu del dataprovider
+Facendo click con il tasto destro del mouse sul nome del dataprovider si apre un menu contestualizzato che permette di
+- ![](add.png) **Aggiungi relazione**: Aggiungere una relazione tra dataprovider e cattura
+- ![](cross.png) **Elimina**: Eliminare un dataprovider
 
  

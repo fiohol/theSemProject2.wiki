@@ -1,5 +1,6 @@
 Costituito da tre sottopannelli la funzionalità permette di configurare e manutenere l'indice di lucene utilizzato dal classificatore. Dato che il sistema gestisce contemporanamente più lingue, il pannello permette di agire su ogni indice di ogni lingua.
 La seleziona della lingua avviene attraverso il selettore:
+
 -![](world.png) **Lingua analizzatore sintattico**: Permette di selezionare la lingua con cui funzionano i pannelli. 
 
 >Il cambio lingua a volte richiede l'attesa di un po' di tempo per il caricamento dell'indice.

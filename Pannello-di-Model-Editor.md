@@ -68,6 +68,38 @@ Una sorgente di un dataprovider è costituita da una serie di parametri:
 - **Il carattere di quoting delle stringhe**
 - **Il separatore delle righe**
 
+Una volta definita la sorgente l'utente può decidere se procedere manualmente alla mappatura e alla tipizzazione dei campi oppure se vuole chiedere al sistema di leggere l'intestazione del file
+Esiste una barra dei pulsanti che permette di:
+- ![](bin_closed.png) **Cancellare** la riga di mappatura selezionata nella tabella delle intestazioni sosttostanti
+- ![](page_white_wrench.png) **Leggere le intestazioni** del file sorgente, andando a popolare la tabella delle intestazioni
+- ![](drive_burn.png) **Caricare nell'indice** il contenuto del file.
+
+Una volta lette le intestazioni del file sorgente, la tabella delle mappature del dataprovider risulterà popolata.
+
+###Tabella di mappatura
+La tabella di mappatura è costituita da 4 colonne:
+- **Campo**: contiene il nome del campo del dataprovider. Normalmente è il nome trovato nella prima riga del file corrispondente alla colonna
+- **Tipo**: tipo del contenuto. Il tipo può essere
+  - Testo: campo contenente una sequenza di caratteri
+  - Date: campo data (il sistema cercherà di parsare il contenuto)
+  - Integer: campo intero
+  - Real: campo in virgola mobile
+  - Number: numero generico
+  - Boolean: true o false
+- **Posizione**: posizione del campo nella tabella. Se il campo è la prima colonna la posizione sarà 1.
+- **Tabella**: indica la relazione tra il campo del dataprovider e una **Tabella** di modello. 
+>Se un campo viene fatto corrispondere ad una tabella di modello esistente, tale tabella non sarà più modificabile dalla sezione **Tabelle** ma sarà automaticamente alimentata dai valori assunti dal campo della tabella di dataprovider assegnato. 
+
+>Questa funzionalità è particolarmente utile quando si vogliono popolare tabelle in modo rapido per poi utilizzarle per normalizzazioni o arricchimenti.
+
+Quando un utente fa click con il tasto sinistro del mouse sul nome di un campo nella tabella di mappatura i valori della singola riga della tabella vengono riportati nel Pannello di Modifica
+
+###Pannello di modifica
+Attraverso questo pannello è possibile aggiungere o modificare un campo sulla tabella di mappatura.
+Esiste una barra dei pulsanti che permette di:
+- ![](add.png) **Nuovo**: partire con la definizione di un nuovo campo
+- ![](page_save.png) **Salva**: salvare le modifiche effettuate sul campo
+
 
 
  

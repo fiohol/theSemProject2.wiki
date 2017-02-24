@@ -28,9 +28,46 @@ Un segmento può essere marcato come un segmento sul cui testo può agire il cla
 Le catture sono una collezione di pattern che, in caso di match positivo permettono di estrarre informazioni da una o più sentenze. Quando una cattura viene definita deve essere indicato anche la posizione del sotto-pattern che deve essere estratto. Le catture possono agire a livello di intero testo di segmento oppure a livello di singola sentenza. 
 Le catture possono agire anche sul risultato di un'altra cattura, attraverso una definizione gerarchica. 
 Una cattura può essere configurata anche per classificare un segmento in un particolare sottoramo di classificazione. 
-Il valore estratto da una cattura è tipizzato e può essere normalizzato con valori fissi o attraverso una sintassi propria del componente String Formatter di java. Informazione disponibili all'indirizzo https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html.
+Il valore estratto da una cattura è tipizzato e può essere normalizzato con valori fissi o attraverso una sintassi propria del componente String Formatter di java. 
+>Informazione disponibili all'indirizzo https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html.
 
 #Tabelle
-Ogni tabella, riferibile tramite nome è una lista finita di valori fissi o espressioni regolari che caratterizzano un oggetto. Una tabella può essere costituita, per esempio, un elenco di nomi propri di persona che possono essere utlizzati per individuare il nome scritto in una particolare zona del documento. Avere queste liste, che possono essere caricate anche da file .csv, permette di andare a ricercarcare particolari elementi nel testo, quando questi possono assumere un numero finito e ben identificabili di valori. Come le definizioni del dizionario le tabelle possono essere utilizzate come elemento atomico nella definizione di altri pattern all'interno di segmenti o catture. Una tabella può essere riferita con la sintassi #nome_tabella .
+Ogni tabella, riferibile tramite nome è una lista finita di valori fissi o espressioni regolari che caratterizzano un oggetto. Una tabella può essere costituita, per esempio, un elenco di nomi propri di persona che possono essere utlizzati per individuare il nome scritto in una particolare zona del documento. Avere queste liste, che possono essere caricate anche da file .csv, permette di andare a ricercarcare particolari elementi nel testo, quando questi possono assumere un numero finito e ben identificabili di valori. Come le definizioni del dizionario le tabelle possono essere utilizzate come elemento atomico nella definizione di altri pattern all'interno di segmenti o catture. >Una tabella può essere riferita con la sintassi #nome_tabella .
 
 #Data providers
+Un dataprovider è una sorgente dati che può essere utilizzata per:
+- arricchire
+- normalizzare
+- estrarre informazioni
+Un dataprovider può essere istanziato una volta ed essere utilizzato tante volte quanto l'utente desideri. E' sufficiente definire la **Relazione** del dataprovider con il modello.
+
+>La sorgente di un data provider è costituito da un file CSV. Il dataprovider viene poi materializzato all'interno della cartella dell'indice sottoforma di indice di Lucene.
+
+##Menu DataProviders
+Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Data providers** si apre il menu contestualizzato con la voce:
+- ![](plug.png) **Aggingi provider**: Aggiungere un nuovo data provider
+Cliccando sulla voce si può aggiungere un nuovo dataprovider
+
+##Creazione di un Data Provider
+Quando si crea un nuovo dataprovider l'utente deve specificare solo il nome.
+Quando un dataprovider è creato appare una nuova sottocartella nella voce **Data providers** del Model Editor.
+>**Il nome del dataprovider**: E' la chiave per riconoscere il dataprovider in tutto il modello
+
+##Modifica di un Data Provider
+Cliccando con il tasto sinistro del mouse sul nome del dataprovider il pannello centrale di configurazione presenta:
+- i dati di configurazione della sorgente del dataprovider
+- l'area delle mappature tra colonne e catture
+- il pannello per inserire una configurazione.
+
+###Dati di configurazione della sorgente 
+Una sorgente di un dataprovider è costituita da una serie di parametri:
+- **La codifica dei caratteri usata nel file di sorgente**: UTF-8 o ISO
+- **Il file sorgente**
+- **Il delimitatore di colonna**
+- **Il carattere di escaping**
+- **Il carattere di quoting delle stringhe**
+- **Il separatore delle righe**
+
+
+
+ 

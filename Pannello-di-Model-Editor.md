@@ -21,4 +21,18 @@ E' inoltre presente una barra dei pulsanti con le seguenti funzionalità:
 - ![](doc_convert.png) **Compila**: compila il modello senza salvarlo (utile per i test)
 - ![](text_indent.png) **Segmenta**: applica il modello al testo presente nel pannello **Testo documento** inserendo il risultato nel pannello **HTML**
 - ![](arrow_undo.png) **Reset**: resetta le modifiche apportate ricaricando il modello salvato
+
+#Albero del modello
+L'albero del modello rappresenta una versione navigabile della configurazione del modello.
+Contiene una radice non modificabile e 5 cartelle principali:
+- Dizionario
+- Catture
+- Segmenti
+- Tabelle
+- Data providers
+
+Cliccando con il tasto sinistro del mouse su ogni una di queste cartelle il pannello centrale riporta le configurazioni (se possibile) dei singoli componenti
+Ogni componente può avere o meno "figli". 
+
+Cliccando con il tasto destro del mouse su ogni una di queste cartelle si apre un menu personalizzato che permette di agire sugli elementi specifici contenuti nella cartella stessa.
  

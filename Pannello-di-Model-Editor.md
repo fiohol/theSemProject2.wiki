@@ -14,6 +14,11 @@ La pagina è divisa in 3 aree verticali:
 - **L'albero del modello** a sinistra
 - **Il pannello di configurazione** centrale
 - **L'area di test** a destra
-E' inoltre presente una barra dei pulsanti con le seguenti funzionalità:
 
+E' inoltre presente una barra dei pulsanti con le seguenti funzionalità:
+- ![](application_cascade.png) **Disancora**: fa diventare l'editor una finestra autonoma
+- ![](disk.png) **Salva**: salva il modello di segmentazione nell'indice del sistema
+- ![](doc_convert.png) **Compila**: compila il modello senza salvarlo (utile per i test)
+- ![](text_indent.png) **Segmenta**: applica il modello al testo presente nel pannello **Testo documento** inserendo il risultato nel pannello **HTML**
+- ![](arrow_undo.png) **Reset**: resetta le modifiche apportate ricaricando il modello salvato
  

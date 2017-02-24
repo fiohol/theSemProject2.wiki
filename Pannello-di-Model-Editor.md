@@ -14,5 +14,6 @@ La pagina è divisa in 3 aree verticali:
 - **L'albero del modello** a sinistra
 - **Il pannello di configurazione** centrale
 - **L'area di test** a destra
+E' inoltre presente una barra dei pulsanti con le seguenti funzionalità:
 
  

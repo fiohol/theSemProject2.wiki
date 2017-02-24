@@ -101,3 +101,7 @@ e decidere quali siano le catture che il campo del dataprovider deve matchare o 
 Cliccando con il tasto sinistro su una riga della tabella di mappatura, il pannello di configurazione sottostante assume i valori definiti nella riga e permette di modificarli.
 
 Ogni modifica deve essere confermata con la pressione del tasto ![](page_save.png) **Salva**.
+
+##Menu della relazione
+Facendo click con il tasto destro del mouse sul nome della relazione nell'albero del modello, appare il menu che permette di:
+- ![](cross.png) **Elimina**: Eliminare la relazione

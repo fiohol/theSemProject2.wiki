@@ -30,4 +30,8 @@ Contiene una radice non modificabile e 5 cartelle principali corrispondenti ogni
 Ogni componente può avere o meno "figli". 
 
 >Cliccando con il tasto destro del mouse su ogni una di queste cartelle si apre un menu personalizzato che permette di agire sugli elementi specifici contenuti nella cartella stessa.
+
+#Pannello di configurazione
+Il pannello centrale di configurazione contiene informazioni contestualizzate in funzione del nodo selezionato con un click del tasto sinistro sull'albero del modello.
+
  

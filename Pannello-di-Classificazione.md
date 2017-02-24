@@ -3,6 +3,14 @@ E' costituito da due sezioni:
 - Albero navigabile di classificazione
 - Area del testo
 
+Inoltre è presente la barra dei pulsanti
+
+#Barra dei pulsanti
+La barra dei pulsanti prevede tre pulsanti:
+- ![](doc_excel_table.png) **Batch**: processa (classifica) i valori contenuti in un file excel. La colonna con la descrizione è selezionabile in fase di apertura del file
+- ![](bug.png) **Classifica**: tokenizza e classifica quanto scritto nella casella del testo da classificare
+- ![](arrow_undo.png) **Reset**: Ripulisce tutte le caselle
+
 #Albero navigabile di classificazione
 L'albero di classificazione è l'insieme dei Nodi all'interno dei quali è possibile classificare un segmento di testo.
 Ogni nodo è istruito da **Esempi** contenuti nell'indice del classificatore.
@@ -17,10 +25,13 @@ Cliccando sul simbolo **'+'** vicino al nome di ogni nodo si può espandere il s
 Cliccando sul tasto destro del mouse sul nome di ogni nodo appare un menu contestualizzato che permette di fare diverse operazioni su un nodo:
 - ![Elimina](cross.png) **Elimina [nome_del_nodo]**: Permette di eliminare un nodo e tutto l'eventuale sottoramo (e cancellare dall'indice tutti i documenti di esempio per quel nodo e sottoramo)
 - ![Add](add.png) **Aggiungi nodo**: permette di aggiungere un nodo figlio al nodo corrente. Attenzione: i nomi dei nodi sono chiave. Non è possibile avere due nodi con lo stesso nome.
-- ![Istruisci](flag_blue.png) **Istruisci**: appare solo quando è selezionato almeno un segmento. Utilizza il segmento, o i segmenti selezionati, per istruire il nodo. Nell'indice di istruzione vengono creati tanti documenti associati al nodo quanto è il numero specificato nella casella **Peso Istruzione** della barra superiore.
 
 #Area del testo
 L'area del testo prevede tre sezioni:
 - Testo da classificare
 - Testo tokenizzato
 - Risultato della classificazione.
+
+##Testo da classificare
+E' un'area di testo dove l'utente può scrivere il testo che vuole classificare. Se nella tabella dei segmenti viene selezionato un segmento la casella viene popolata con il testo del segmento
+

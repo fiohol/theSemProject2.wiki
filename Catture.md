@@ -43,10 +43,42 @@ I dati di configurazione della cattura sono:
 La barra dei pulsanti della definizione cattura prevede:
 - ![](application_link.png) **Segmenti**: Permette di definire su quali segmenti o sottosegmenti la cattura agisce
 - ![](cross_shield.png) **Blocchi**: Permette di definire quali catture l'eventuale valorizzazione della cattura in oggetto vada a bloccare. Ci possono essere casi, infatti, in cui le catture possano avere pattern ambigui o essere una specifica dell'altra. Se si verifica la situazione più specifica, si può bloccare la situazione più generica
-- ![](sitemap.png) **Classificazione": Permette di selezionare un Nodo dell'albero di classificazione dove classificare il segmento se la cattura ha successo
+- ![](sitemap.png) **Classificazione**: Permette di selezionare un Nodo dell'albero di classificazione dove classificare il segmento se la cattura ha successo
 
+##Definizione dei pattern
+La definizione dei pattern di cattura permette di definire i pattern (e l'ordine di azione degli stessi) per catturare i dati da un testo. I pattern sono espressioni regolari
+I pattern vengono gestiti attraverso:
+- Tabella dei pattern, che ne contiene l'elenco
+- Pannello di definizione dei pattern
+- Barra dei pulsati dei pattern
 
+###Tabella dei pattern
+La tabella dei pattern contiene l'elenco di tutti i pattern che definiscono la cattura
+La tabella prevede le seguenti colonne:
+- **Pattern**: regex di cattura
+- **#**: posizione del valore catturato nella regex. Se posto a 0 il sistema cattura come valore tutto ciò che matcha la regex. Se la regex è costituita da una sequenza di pattern racchiusi tra parentesi l'indice di cattura permette di catturare solo la parte che matcha il sottopattern
+- **Norm**: versione normalizzata del valore. Una volta catturato un valore questo può essere normalizzato con un valore fisso
 
+Quando un utente clicca su un pattern, la definizione del pattern viene riportata nel pannello di definizione dei pattern
+
+###Pannello della gestione della definizione del pattern
+Il pannello è costituito da una serie di campi utili alla costruzione di una definizione e da una barra dei pulsanti.
+Quando un pattern è selezionato nella tabella dei pattern il pannello viene popolato con i dati del pattern selezionato.
+Il pannello può essere usato anche per inserire un nuovo pattern.
+I componenti del pannello sono:
+- **Pattern**: espressione regolare che costituisce il pattern
+- **Cattura**: indice della cattura (0 se si vuole catturare tutto ciò che matcha)
+- **Normalizzata**: eventuale valore normalizzato da inserire nella cattura in caso di match
+- **Testo di prova**: casella di testo dove è possibile verificare se l'espressione regolare scritta funzioni o meno.
+
+####Barra dei pulsanti
+La barra dei pulsanti del pannello di gestione delle definizioni include:
+- ![](add.png) **Aggiungi**: per aggiungere una nuova definizione. Di fatto azzera il pannello di gestione della definizione
+- ![](page_save.png) **Salva**: salva le modifiche fatte ad una definizione se si tratta di una modifica o inserisce la definizione nel dizionario se si tratta di una nuova creazione.
+- ![](page_white_swoosh.png) **Testa pattern**: testa la correttezza del pattern inserito
+- ![](sockets.png) **Verifica match**: testa il pattern inserito sul testo di prova
+
+> Al salvataggio viene sempre verificata la correttezza dell'espressione regolare inserita
 
 
 

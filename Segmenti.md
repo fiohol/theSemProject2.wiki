@@ -14,3 +14,29 @@ In una legge ad esempio le informazioni di testata (tipo di legge, giorno e mese
 
 Un segmento può essere marcato come un segmento sul cui testo può agire il classificatore bayesiano.
 
+#Menu Segmenti
+Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Segmenti** si apre il menu contestualizzato con la voce:
+- ![](script.png) **Aggingi segmento**: Aggiungere un nuovo segmento
+Cliccando sulla voce si può aggiungere un nuovo segmento
+
+#Creazione di un Segmento
+Quando si crea un nuovo segmento l'utente deve specificare solo il nome.
+Quando un segmento è creato appare una nuova sottocartella nella voce **Segmenti** del Model Editor.
+Ogni **Segmento** contiene sempre due figli:
+- **Catture**: le catture che agiscono a livello di segmento
+- **Formule**: le formule che agiscono a livello di segmento per combinare assieme il valore delle catture.
+
+#Modifica di un Segmento
+Cliccando con il tasto sinistro del mouse sul nome del segmento il pannello centrale di configurazione presenta:
+- i dati di configurazione del segmento
+- l'elenco dei pattern che servono per identificare il segmento
+- il pannello per inserire una configurazione dei pattern
+
+##Dati di configurazione del segmento
+Un segmento è costituita da una serie di parametri:
+- **Nome**: Nome del segmento
+- **Default**: Yes/no. Se Yes il segmento è identificato come il segmento di default. Significa che finché non viene trovato nessun match con nessun altro segmento il documento viene identificato come questo segmento
+- **Multiple**: Yes/no. Se Yes il segmento è multiplo. Significa che nel documento possono apparire più segmenti di questo tipo (ad esempio gli articoli di una legge)
+- **Classify**: Yes/no. Se Yes il classificatore bayesiano agisce sul testo del segmento.
+
+

@@ -3,3 +3,14 @@ Le catture possono agire anche sul risultato di un'altra cattura, attraverso una
 Una cattura può essere configurata anche per classificare un segmento in un particolare sottoramo di classificazione. 
 Il valore estratto da una cattura è tipizzato e può essere normalizzato con valori fissi o attraverso una sintassi propria del componente String Formatter di java. 
 >Informazione disponibili all'indirizzo https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html.
+
+#Menu catture
+Cliccando con il tasto destro del mouse sulla voce dell'albero del modello **Catture** si apre il menu contestualizzato con le voci:
+- ![](doc_tag.png) **Aggiungi cattura**: per aggiungere una nuova cattura
+- ![](compress.png) **Comprimi catture**: per comprimere sotto un'unica cattura regole diverse che catturano lo stesso tipo di dati. Utile se si definiscono ad esempio due regole per la cattura "Pippo". Questa funzionalità permette, anziché avere due nodi denominati "Pippo" avere un nodo con più pattern di definizione. E' una funzionalità storica perché inizialmente il modello era una configurazione XML che veniva scritta a mano e quindi poteva dare atto ad una serie incontrollata di doppioni
+- ![](package.png) **Aggiungi gruppo catture**: per aggiungere un gruppo di catture come contenitore di catture dello stesso tipo. I gruppi non hanno nessuna funzionalità effettiva se non quella di creare ordine nell'albero del modello. Chiudendo un gruppo si nascondono tutte le catture in esso contenute.
+- ![](page_paste.png) **Incolla cattura**: per incollare una cattura precedentemente tagliata. Appare solo se prima viene tagliata una cattura
+
+
+
+> Le catture definite sotto il nodo **Catture** sono catture globali e possono agire su un numero definito di segmenti

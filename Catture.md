@@ -104,9 +104,14 @@ Cliccando con il tasto destro del mouse sul nodo con il nome della cattura si ap
 - ![](cross.png) **Elimina**: per eliminare una cattura (e tutti i suoi figli)
 
 #Creazione di un gruppo
-
-#Modifica del gruppo
+I gruppi non hanno nessuna funzionalità effettiva se non quella di creare ordine nell'albero del modello. Chiudendo un gruppo si nascondono tutte le catture in esso contenute.
+Per creare un gruppo basta selezionare **Aggiungi gruppo catture** dal menu contestualizzato sul nodo **Catture** e specificarne il nome. I nodi dei gruppi hanno il nome racchiuso tra parentesi graffe.
 
 ##Menu del gruppo
+Cliccando con il tasto destro del mouse sulla voce dell'albero del modello che contiene il nome del gruppo si apre il menu contestualizzato con le voci:
+- ![](doc_tag.png) **Aggiungi cattura**: per aggiungere una nuova cattura
+- ![](compress.png) **Comprimi catture**: per comprimere sotto un'unica cattura regole diverse che catturano lo stesso tipo di dati. Utile se si definiscono ad esempio due regole per la cattura "Pippo". Questa funzionalità permette, anziché avere due nodi denominati "Pippo" avere un nodo con più pattern di definizione. E' una funzionalità storica perché inizialmente il modello era una configurazione XML che veniva scritta a mano e quindi poteva dare atto ad una serie incontrollata di doppioni
+- ![](application_edit.png) **Rinomina gruppo catture**: per rinominare un gruppo di catture.
+- ![](page_paste.png) **Incolla cattura**: per incollare una cattura precedentemente tagliata. Appare solo se prima viene tagliata una cattura
 
 > Le catture definite sotto il nodo **Catture** sono catture globali e possono agire su un numero definito di segmenti

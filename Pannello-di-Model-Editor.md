@@ -7,7 +7,7 @@ In un modello si trovano:
 - Catture
 - Segmenti
 - Tabelle
-- Data providers 
+- [Data providers](https://github.com/fiohol/theSemProject2/wiki/Data-providers)
 
 #Dizionario
 Il dizionario è una collezione di definizioni. Una definizione è costituita da un nome e da un pattern. Una definizione può essere utilizzata come oggetto atomico nella definizione di altri pattern, rendendo così la definizione dei pattern stessi, ricorsiva.

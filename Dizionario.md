@@ -41,12 +41,10 @@ I componenti del pannello sono:
 La barra dei pulsanti del pannello di gestione delle definizioni include:
 - ![](add.png) **Aggiungi**: per aggiungere una nuova definizione. Di fatto azzera il pannello di gestione della definizione
 - ![](page_save.png) **Salva**: salva le modifiche fatte ad una definizione se si tratta di una modifica o inserisce la definizione nel dizionario se si tratta di una nuova creazione.
-
-> Al salvataggio viene sempre verificata la correttezza dell'espressione regolare inserita
-
 - ![](page_white_swoosh.png) **Testa pattern**: testa la correttezza del pattern inserito
 - ![](sockets.png) **Verifica match**: testa il pattern inserito sul testo di prova
 
+> Al salvataggio viene sempre verificata la correttezza dell'espressione regolare inserita
 
 
 

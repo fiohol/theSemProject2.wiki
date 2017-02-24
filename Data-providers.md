@@ -65,8 +65,18 @@ Esiste una barra dei pulsanti che permette di:
 
 ##Menu del dataprovider
 Facendo click con il tasto destro del mouse sul nome del dataprovider si apre un menu contestualizzato che permette di
-- ![](add.png) **Aggiungi relazione**: Aggiungere una relazione tra dataprovider e cattura
+- ![](connect.png) **Aggiungi relazione**: Aggiungere una relazione tra dataprovider e cattura
 - ![](cross.png) **Elimina**: Eliminare un dataprovider
 
 #Relazioni del dataprovider
-Una relazione del dataprovider è una 
+Una relazione del dataprovider è una mappatura tra i campi del dataprovider e una o più catture.
+I campi del dataprovider possono essere marcati come:
+- Campi chiave in relazione ad una cattura
+- Campi di importazione
+- Campi ignorati
+
+Il sistema funziona in questo modo: definiti i campi chiave della relazione, il segmentatore controlla se i valori rilevati in un segmento - dove la relazione agisce - nelle catture indicate in relazione con i campi chiave, corrispondono ai valori contenuti in una riga del dataprovider. In caso di successo importa i campi flaggati come importazione.
+>Si tratta di fatto di un **Cerca verticale** che usa come chiave i valori trovati nel segmento e come valor i valori marcati come importati
+
+##Creazione di una relazione
+Per creare una relazione è sufficiente specificarne il nome.

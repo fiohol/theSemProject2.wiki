@@ -165,6 +165,8 @@ Il sottopannello permette di visualizzare, filtrare e cancellare (o spostare) i 
 Attraverso questa funzionalità è possibile istruire massivamente un indice di Lucene a partire da un foglio Excel strutturato.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Classificatore
 
+Maggiori dettagli nella pagina del [Pannello Gestione Indice](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Gestione-Indice)
+
 ## Pannello System
 Il pannello di sistema è un pannello per la visualizzazione del log e degli eventi di sistema.
 

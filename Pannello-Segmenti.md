@@ -2,6 +2,8 @@ Il Pannello Segmenti permette di lavorare su un insieme di segmenti estratti dai
 Obbiettivo di questa funzione è quello di permettere all'utente di valutare la qualità della segmentazione e della classificazione dei segmenti stessi. 
 E' possibile infatti confermare le classificazioni, oppure usare i segmenti generati come training set per altre categorie, nonché estrarre dai segmenti stessi pattern di espressioni regolari per popolare regole di cattura.
 
+![](Segment01.PNG)
+
 #Struttura 
 Il pannello è diviso in due grandi sezioni:
 - L'albero di classificazione a destra

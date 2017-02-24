@@ -76,9 +76,16 @@ La barra dei pulsanti contiene i pulsanti
   - testo: per cercare nel testo tokenizzato
   - origine: per cercare nel testo originario
 
+###Tabella dei documenti
+La tabella dei documenti presenta l'elenco di tutti i documenti presenti nell'indice.
+Le colonne sono:
+- **Testo**: testo tokenizzato
+- **Originale**: testo origine
+- **Level1..Level6**: livelli di classificazione
+- **Class1**: prima classificazione data dal motore durante la riclassificazione
+- **Class2**: seconda classificazione data dal motore durante la riclassificazione
 
-
-
+> In Class1 e Class2 viene messo il valore della classificazione se diversa da quella per cui il documento è usato come esempio di istruzione, viene messo il valore **OK** se è uguale.
 
 #Costruzione Indice
 Attraverso questa funzionalità è possibile istruire massivamente un indice di Lucene a partire da un foglio Excel strutturato.

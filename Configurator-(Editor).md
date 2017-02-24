@@ -149,8 +149,10 @@ Il Model Editor è uno strumento che permette di configurare il sistema di Segme
 Un modello è un insieme di regole che permettono di segmentare (dividere) un documento ed estrarre informazioni.
 Le regole sono espresse attraverso espressioni regolari che costituiscono i così detti pattern pattern. 
 Il pattern matching è l'azione di controllo della presenza di un certo pattern all'interno di una stringa di caratteri.
-In un modello si trovano dizionari, tabelle, segmenti e catture.
+In un modello si trovano dizionari, tabelle, segmenti, catture e dataproviders con le loro relazioni.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Configurazione Segmentatore
+
+Maggiori dettagli nella pagina del [Model Editor](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Model-Editor)
 
 ## Pannello di Gestione Indice
 Costituito da tre sottopannelli la funzionalità permette di configurare e manutenere l'indice di lucene utilizzato dal classificatore.

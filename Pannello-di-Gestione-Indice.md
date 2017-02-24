@@ -36,6 +36,16 @@ Attraverso la pressione del pulsante
 >Se viene flaggato il flag **Usa nomi categorie** anche i nomi delle categorie viene usato come documento di istruzione.
 
 ##Formato del file Excel
+
 Il formato del file excel deve essere:
-- 
+- Level1: Primo livello
+- Level2: Secondo livello
+- Level3: Terzo livello
+- Level4: Quarto livello
+- Level5: Quinto livello
+- Level6: Sesto livello
+- Testo: Testo
+
+>Se la classificazione prevede meno di 6 livelli le colonne devono essere lasciate vuote (NON CANCELLATE)
+ 
 

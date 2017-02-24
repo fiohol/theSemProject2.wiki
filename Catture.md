@@ -23,6 +23,17 @@ Cliccando con il tasto sinistro del mouse sul nome della cattura il pannello cen
 ##Dati di configurazione della cattura
 I dati di configurazione della cattura sono:
 - **Nome**: non modificabile. E' il nome della cattura
+- **Tipo**: tipo dei dati catturati. Una cattura può essere di tipo:
+  - Text
+  - Data
+  - Real
+  - Integer
+  - Number
+  - Boolean
+- **Format**: pattern di tipo String.format per formattare il valore catturato
+- **Scope**: può assumere i valori **Local** o **Sentence** a seconda che si desideri che la cattura funzioni per "riga" o per "frase".
+- **Temporanea**: se flaggato la cattura perde il suo valore appena termina la fase di segmentazione. Una cattura temporanea è utile quando si vuole poi lavorare ulteriormente sul suo valore. E' possibile infatti creare **catture figlie di catture** ovvero catture che agiscono (a questo punto solo a livello local) sul valore estratto da una cattura più ampia. In questo caso le catture foglia sono materializzate e quelle ai livelli intermedi normalmente sono temporanee.
+
 
 ##Menu della cattura
 

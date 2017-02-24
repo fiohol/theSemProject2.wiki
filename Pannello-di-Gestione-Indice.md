@@ -15,7 +15,7 @@ Il pannello è costituito da
 - ![](add.png) **Aggiungi stop word**: aggiunge una parola
 - ![](bin_closed.png) **Cancella Selezionati**: cancella la parola selezionata
 - ![](cross.png) **Resetta filtri**: rimuove tutti i filtri 
-- ![](magninfier.png) **Cerca**: cerca una parola in tabella
+- ![](magnifier.png) **Cerca**: cerca una parola in tabella
 
 #Documenti Indice
 Il sottopannello permette di visualizzare, filtrare e cancellare (o spostare) i documenti che sono presenti nell'indice e che agiscono da esempio di classificazione per il motore Bayesiano.

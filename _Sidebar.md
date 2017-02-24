@@ -17,5 +17,6 @@
   * [Pannello Copertura Catture](https://github.com/fiohol/theSemProject2/wiki/Pannello-Copertura-Catture)
   * [Pannello di Classificazione](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Classificazione)
   * [Pannello di Segmentazione](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Segmentazione)
+  * [Pannello di Model Editor](https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Model-Editor)
 
 

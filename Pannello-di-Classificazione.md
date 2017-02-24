@@ -35,3 +35,9 @@ L'area del testo prevede tre sezioni:
 ##Testo da classificare
 E' un'area di testo dove l'utente può scrivere il testo che vuole classificare. Se nella tabella dei segmenti viene selezionato un segmento la casella viene popolata con il testo del segmento
 
+##Testo tokenizzato
+E' l'area dove viene inserita la tokenizzazione del testo contenuto in Testo da classificare dopo la pressione del pulsante **Classifica**
+
+##Risultato della classificazione
+Contiene, sottoforma di alberi navigabili, il risultato della classificazione.
+

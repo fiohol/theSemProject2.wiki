@@ -1,5 +1,7 @@
 Il pannello di segmentazione è un pannello "Demo" dove si può testare la qualità del segmentatore e del segmentatore. 
 
+![](Segmentazione01.PNG)
+
 E' costituito da tre sezioni:
 - Area del testo, a sinistra
 - Area dei risultati, a destra

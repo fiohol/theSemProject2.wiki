@@ -49,6 +49,34 @@ La barra dei pulsanti dell'albero dei nodi prevede le funzionalità:
 
 > I nodi ricercati possono essere tutti oppure solo quelli istruiti (con documenti associati). La modalità di ricerca dipende dal flag **Istruite**.
 
+##Pannello dei documenti dell'indice
+Il pannello dell'indice dei documenti è diviso in tre parti:
+- Barra dei pulsanti
+- Tabella dei documenti 
+- Anteprima del testo
+
+###Barra dei pulsanti
+La barra dei pulsanti contiene i pulsanti
+- ![](table.png) **Ricarica**: Ricarica l'indice nella tabella
+- ![](arrow_out.png) **Esporta**: Esporta l'indice su file excel (nello stesso formato utilizzabile per l'importazione)
+- ![](microphone.png) **Frequenze selezionati**: Ricava le frequenze delle parole presenti, al netto degli scarti, nei documenti selezionati. Se non è selezionato nessun documento, calcola le frequenze su tutti i documenti.
+- ![](doc_page.png) **Categoria**: Filtra i documenti in funzione della categoria dell'albero selezionata (combinando i filtri con il filtro sul testo)
+- ![](bug.png) **Classifica**: Classifica i documenti selezionati. Se nessun documento è selezionato, classifica tutti i documenti. E' una funzione utile per giudicare la qualità dell'indice. Si verifica se i documenti vengono classificati nelle stesse cartelle di cui sono esempio di istruzione.
+- ![](spellcheck.png) **Conferma cambiamenti**: Quando a seguito di un test di classificazione, un documento viene classificato su un Nodo diverso da quello di cui è esempio di istruzione, attraverso questo pulsante si può spostare l'esempio dalla cartella originaria a quella consigliata dal sistema
+- ![](link_break.png) **Non confermare**: Quando a seguito di un test di classificazione, un documento viene classificato su un Nodo diverso da quello di cui è esempio di istruzione, attraverso questo pulsante si può riconfermare l'esempio usandolo ulteriormente come esempio (cioè duplicando gli esempi per rafforzare la cosa)
+- ![](bin_closed.png) **Cancella selezionati**: Cancella i documenti selezionati dall'indice
+- ![](cross.png) **Elimina filtri**: Cancella i filtri attivi
+- ![](magnifier.png) **Cerca**: Cerca nel testo o nella classificazione quanto specificato dall'utente. Se non viene specificato nulla la ricerca avviene  in tutte le colonne in contemporanea. La sintassi per cercare nelle colonne è:
+  - level1: per cercare nel livello 1
+  - level2: per cercare nel livello 2
+  - level3: per cercare nel livello 3
+  - level4: per cercare nel livello 4
+  - level5: per cercare nel livello 5
+  - level6: per cercare nel livello 6
+  - testo: per cercare nel testo tokenizzato
+  - origine: per cercare nel testo originario
+
+
 
 
 

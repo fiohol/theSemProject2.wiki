@@ -9,6 +9,10 @@ In un modello si trovano:
 - [Tabelle] (https://github.com/fiohol/theSemProject2/wiki/Tabelle)
 - [Data providers](https://github.com/fiohol/theSemProject2/wiki/Data-providers)
 
-
+#Struttura
+La pagina è divisa in 3 aree verticali:
+- **L'albero del modello** a sinistra
+- **Il pannello di configurazione** centrale
+- **L'area di test** a destra
 
  

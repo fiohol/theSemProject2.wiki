@@ -61,6 +61,18 @@ La tabella prevede le seguenti colonne:
 
 Quando un utente clicca su un pattern, la definizione del pattern viene riportata nel pannello di definizione dei pattern.
 
+####Barra dei pulsanti
+La barra dei pulsanti della tabella di definizione dei pattern è costituita da una serie di pulsanti che **agiscono sempre sul pattern selezionato**
+Le funzionalità sono:
+- ![] (bin_closed.png) **Elimina**: Elimina il pattern selezionato
+- ![] (arrow_in.png) **Importa**: Importa la tabella dei pattern da un file 
+- ![] (arrow_out.png) **Esporta**: Esporta la tabella dei pattern su file
+- ![] (cross.png) **Elimina filtri**: Rimuove tutti i filtri
+- ![] (magnifier.png) **Cerca**: cerca nell'elenco dei pattern
+- Ci sono poi dei pulsanti che permettono di spostare più in alto o più in basso i pattern.
+
+>Nota:il motore appena trova un match si ferma nell'analizzare la cattura. Questo significa che i pattern più significativi e meno generici devono essere messi per primi.
+
 ###Pannello di definizione del pattern
 Il pannello è costituito da una serie di campi utili alla costruzione di una definizione e da una barra dei pulsanti.
 Quando un pattern è selezionato nella tabella dei pattern il pannello viene popolato con i dati del pattern selezionato.
@@ -76,7 +88,7 @@ I componenti del pannello sono:
 ####Barra dei pulsanti
 La barra dei pulsanti del pannello di gestione delle definizioni include:
 - ![](add.png) **Aggiungi**: per aggiungere una nuova definizione. Di fatto azzera il pannello di gestione della definizione
-- ![](page_save.png) **Salva**: salva le modifiche fatte ad una definizione se si tratta di una modifica o inserisce la definizione nel dizionario se si tratta di una nuova creazione.
+- ![](page_save.png) **Salva**: salva le modifiche fatte ad un pattern se si tratta di una modifica o inserisce il pattern nella tabella dei pattern se si tratta di una nuova creazione.
 - ![](page_white_swoosh.png) **Testa pattern**: testa la correttezza del pattern inserito
 - ![](sockets.png) **Verifica match**: testa il pattern inserito sul testo di prova
 

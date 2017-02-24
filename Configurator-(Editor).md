@@ -133,6 +133,8 @@ In questo strumento interattivo è possibile inserire una descrizione libera e v
 Si tratta di uno strumento molto utile per testare il comportamento del classificatore di Lucene e per fare qualche piccola Demo di Prodotto.
 >Questo è uno strumento che rientra nella categoria degli Strumenti di Test e Demo.
 
+Maggiori dettagli nella pagina del [Pannello di Classificazione] (https://github.com/fiohol/theSemProject2/wiki/Pannello-di-Classificazione)
+
 ## Pannello di Segmentazione
 In questo strumento interattivo è possibile verificare gli effetti della segmentazione e della classificazione su un singolo Documento a partire da un file o da un testo.
 E' possibile anche elaborare in modalità batch il contenuto di una intera cartella.

@@ -23,3 +23,19 @@ Il sottopannello permette di visualizzare, filtrare e cancellare (o spostare) i 
 #Costruzione Indice
 Attraverso questa funzionalità è possibile istruire massivamente un indice di Lucene a partire da un foglio Excel strutturato.
 
+>La costruzione dell'indice va in aggiunta all'indice esistente. Questo significa che l'indice e l'elenco delle stopwords vengono uniti.
+
+Per istruire il sistema è necessario selezionare:
+- **Cartella dell'indice**: posizione dove si vuole memorizzare l'indice
+- **File delle stopwords**: file delle stopwords da integrare. Se non viene specificato vengono usate le stopwords esistenti. Se specificato le stopwords vengono unite alle esistenti.
+- **File Excel**: sorgente excel
+
+Attraverso la pressione del pulsante
+- ![](page_white_stack.png) **Istruisci**
+
+>Se viene flaggato il flag **Usa nomi categorie** anche i nomi delle categorie viene usato come documento di istruzione.
+
+##Formato del file Excel
+Il formato del file excel deve essere:
+- 
+

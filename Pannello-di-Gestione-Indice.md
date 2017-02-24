@@ -40,6 +40,15 @@ Cliccando sul tasto destro del mouse sul nome di ogni nodo appare un menu contes
 - ![Add](add.png) **Aggiungi nodo**: permette di aggiungere un nodo figlio al nodo corrente. Attenzione: i nomi dei nodi sono chiave. Non è possibile avere due nodi con lo stesso nome.
 - ![Istruisci](flag_blue.png) **Istruisci**: appare solo quando è selezionato almeno un documento. Utilizza il documento, o i documenti selezionati, per istruire il nodo. Nell'indice di istruzione vengono creati tanti documenti associati al nodo quanto è il numero specificato nella casella **Peso Istruzione** della barra superiore.
 
+###Barra superiore
+La barra dei pulsanti dell'albero dei nodi prevede le funzionalità:
+- ![] (arrow_in.png) **Importa**: Importa la struttura da un file 
+- ![] (arrow_out.png) **Esporta**: Esporta la tabella su un file
+- ![] (magnifier.png) **Cerca**: Permette di filtrare l'albero dei nodi
+
+> I nodi ricercati possono essere tutti oppure solo quelli istruiti (con documenti associati). La modalità di ricerca dipende dal flag **Istruite**.
+
+
 
 
 #Costruzione Indice

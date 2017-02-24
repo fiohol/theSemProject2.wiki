@@ -67,8 +67,6 @@ L'editor è stato pensato come una collezione di Pannelli di lavoro.
 Ad ogni pannello corrisponde uno specifico scopo ed una specifica funzionalità.
 La barra dei pulsanti in alto permette di gestire le funzionalità trasversali del configuratore.
 
-![Pannello Superiore](topPanel.png)
-
 >Nota: I pulsanti della barra superiore non sono attivi fintantoché il sistema non è inizializzato.
 
 ## Barra Superiore

@@ -6,7 +6,16 @@ La seleziona della lingua avviene attraverso il selettore:
 >Il cambio lingua a volte richiede l'attesa di un po' di tempo per il caricamento dell'indice.
 
 #Stopwords
-Il sottopannello Stopwords permette di gestire le parole di scarto per la lingua selezionata
+Il sottopannello Stopwords permette di gestire le parole di scarto per la lingua selezionata.
+Il pannello è costituito da 
+- Barra dei pulsanti
+- Tabella dei termini
+
+## Barra dei pulsanti
+- ![](add.png) **Aggiungi stop word**: aggiunge una parola
+- ![](bin_closed.png) **Cancella Selezionati**: cancella la parola selezionata
+- ![](cross.png) **Resetta filtri**: rimuove tutti i filtri 
+- ![](magninfier.png) **Cerca**: cerca una parola in tabella
 
 #Documenti Indice
 Il sottopannello permette di visualizzare, filtrare e cancellare (o spostare) i documenti che sono presenti nell'indice e che agiscono da esempio di classificazione per il motore Bayesiano.
